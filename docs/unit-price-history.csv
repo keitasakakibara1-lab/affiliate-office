@@ -22,6 +22,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,barley-tea-bag,25.0,29.33,6
 2026-11-27,barley-tea-bag,26.78,28.72,5
 2026-11-28,barley-tea-bag,26.78,28.72,5
+2026-11-29,barley-tea-bag,26.78,28.72,5
 2026-11-06,battery-aa,55.0,100.55,12
 2026-11-07,battery-aa,55.0,100.55,12
 2026-11-08,battery-aa,55.0,100.55,12
@@ -45,6 +46,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,battery-aa,55.0,98.67,12
 2026-11-27,battery-aa,55.0,99.67,12
 2026-11-28,battery-aa,55.0,99.67,12
+2026-11-29,battery-aa,55.0,99.67,12
 2026-11-06,black-tea-bag,15.9,37.58,15
 2026-11-07,black-tea-bag,15.9,36.53,15
 2026-11-08,black-tea-bag,15.9,36.53,15
@@ -68,6 +70,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,black-tea-bag,15.9,37.58,15
 2026-11-27,black-tea-bag,15.9,37.5,15
 2026-11-28,black-tea-bag,15.9,36.53,15
+2026-11-29,black-tea-bag,15.9,36.53,15
 2026-11-06,cat-food,1708.0,1814.5,15
 2026-11-07,cat-food,1001.75,1757.0,15
 2026-11-08,cat-food,1001.75,1757.0,15
@@ -91,6 +94,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,cat-food,1001.75,1604.5,15
 2026-11-27,cat-food,1001.75,1708.0,15
 2026-11-28,cat-food,1001.75,1708.0,15
+2026-11-29,cat-food,1001.75,1708.0,15
 2026-11-06,chicken-breast,625.0,869.0,12
 2026-11-07,chicken-breast,625.0,869.0,12
 2026-11-08,chicken-breast,625.0,869.0,12
@@ -114,6 +118,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,chicken-breast,544.0,820.0,13
 2026-11-27,chicken-breast,544.0,820.0,13
 2026-11-28,chicken-breast,544.0,820.0,13
+2026-11-29,chicken-breast,544.0,820.0,13
 2026-11-06,coffee-beans,2799.0,3599.0,15
 2026-11-07,coffee-beans,1580.0,3599.0,15
 2026-11-08,coffee-beans,1580.0,3599.0,15
@@ -137,6 +142,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,coffee-beans,1422.0,3599.0,15
 2026-11-27,coffee-beans,1422.0,3599.0,15
 2026-11-28,coffee-beans,1422.0,3599.0,15
+2026-11-29,coffee-beans,1422.0,3778.0,15
 2026-11-06,detergent-dish,634.0,742.8,5
 2026-11-07,detergent-dish,634.0,798.0,13
 2026-11-08,detergent-dish,634.0,798.0,13
@@ -160,6 +166,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,detergent-dish,634.0,989.13,13
 2026-11-27,detergent-dish,634.0,1000.04,12
 2026-11-28,detergent-dish,634.0,1000.04,12
+2026-11-29,detergent-dish,634.0,1000.04,12
 2026-11-06,detergent-laundry,630.0,1028.33,13
 2026-11-07,detergent-laundry,630.0,1028.33,15
 2026-11-08,detergent-laundry,630.0,1028.33,15
@@ -183,6 +190,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,detergent-laundry,630.0,1028.33,15
 2026-11-27,detergent-laundry,630.0,1028.33,15
 2026-11-28,detergent-laundry,630.0,1028.33,15
+2026-11-29,detergent-laundry,630.0,1028.33,15
 2026-11-06,diaper-pants-l,27.85,38.38,6
 2026-11-07,diaper-pants-l,27.85,38.38,6
 2026-11-08,diaper-pants-l,27.85,38.38,6
@@ -206,6 +214,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,diaper-pants-l,32.02,44.5,5
 2026-11-27,diaper-pants-l,32.02,44.5,5
 2026-11-28,diaper-pants-l,32.02,44.5,5
+2026-11-29,diaper-pants-l,32.02,44.5,5
 2026-11-06,diaper-pants-m,23.34,37.65,5
 2026-11-07,diaper-pants-m,23.34,37.65,5
 2026-11-08,diaper-pants-m,23.34,37.65,5
@@ -229,6 +238,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,diaper-pants-m,36.91,37.65,5
 2026-11-27,diaper-pants-m,36.91,37.65,5
 2026-11-28,diaper-pants-m,36.91,37.65,5
+2026-11-29,diaper-pants-m,36.91,37.65,5
 2026-11-06,dog-food,465.33,932.0,15
 2026-11-07,dog-food,465.33,932.0,15
 2026-11-08,dog-food,465.33,932.0,15
@@ -252,6 +262,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,dog-food,465.33,932.0,15
 2026-11-27,dog-food,465.33,932.0,15
 2026-11-28,dog-food,465.33,932.0,15
+2026-11-29,dog-food,465.33,932.0,15
 2026-11-06,drip-coffee,26.73,37.25,15
 2026-11-07,drip-coffee,26.73,36.97,15
 2026-11-08,drip-coffee,26.73,36.97,15
@@ -275,6 +286,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,drip-coffee,26.73,37.8,15
 2026-11-27,drip-coffee,26.73,36.97,15
 2026-11-28,drip-coffee,26.73,37.8,15
+2026-11-29,drip-coffee,26.73,37.8,15
 2026-11-06,flour-soft,298.0,541.0,15
 2026-11-07,flour-soft,298.0,541.0,15
 2026-11-08,flour-soft,298.0,541.0,15
@@ -298,6 +310,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,flour-soft,324.0,541.0,15
 2026-11-27,flour-soft,324.0,541.0,15
 2026-11-28,flour-soft,324.0,541.0,15
+2026-11-29,flour-soft,324.0,541.0,15
 2026-11-06,green-tea-bottle,112.25,148.33,15
 2026-11-07,green-tea-bottle,103.67,122.92,15
 2026-11-08,green-tea-bottle,103.67,122.92,15
@@ -321,6 +334,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,green-tea-bottle,112.25,136.67,15
 2026-11-27,green-tea-bottle,112.25,136.67,15
 2026-11-28,green-tea-bottle,112.25,136.67,15
+2026-11-29,green-tea-bottle,112.25,136.67,15
 2026-11-06,mask-nonwoven,10.0,18.9,15
 2026-11-07,mask-nonwoven,10.0,18.9,15
 2026-11-08,mask-nonwoven,10.0,18.9,15
@@ -344,6 +358,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,mask-nonwoven,10.0,18.9,15
 2026-11-27,mask-nonwoven,10.0,18.9,15
 2026-11-28,mask-nonwoven,10.0,18.9,15
+2026-11-29,mask-nonwoven,10.0,18.9,15
 2026-11-06,mixed-nuts,1780.0,2500.0,15
 2026-11-07,mixed-nuts,1780.0,2500.0,15
 2026-11-08,mixed-nuts,1780.0,2500.0,15
@@ -367,6 +382,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,mixed-nuts,1880.0,2500.0,15
 2026-11-27,mixed-nuts,1880.0,2500.0,15
 2026-11-28,mixed-nuts,1880.0,2500.0,15
+2026-11-29,mixed-nuts,1880.0,2500.0,15
 2026-11-06,oatmeal,1030.0,1060.0,9
 2026-11-07,oatmeal,1030.0,1060.0,9
 2026-11-08,oatmeal,1030.0,1060.0,9
@@ -390,6 +406,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,oatmeal,1060.0,1450.0,6
 2026-11-27,oatmeal,1060.0,1450.0,6
 2026-11-28,oatmeal,1060.0,1450.0,6
+2026-11-29,oatmeal,1060.0,1450.0,6
 2026-11-06,pasta-dry,349.33,410.4,15
 2026-11-07,pasta-dry,349.33,410.4,15
 2026-11-08,pasta-dry,349.33,410.4,15
@@ -413,6 +430,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,pasta-dry,349.33,410.4,15
 2026-11-27,pasta-dry,358.67,410.4,15
 2026-11-28,pasta-dry,358.67,410.4,15
+2026-11-29,pasta-dry,358.67,410.4,15
 2026-11-06,rice-10kg,348.0,399.9,15
 2026-11-07,rice-10kg,348.0,398.0,15
 2026-11-08,rice-10kg,348.0,398.0,15
@@ -436,6 +454,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,rice-10kg,348.0,398.0,15
 2026-11-27,rice-10kg,348.0,398.0,15
 2026-11-28,rice-10kg,348.0,398.0,15
+2026-11-29,rice-10kg,348.0,398.0,15
 2026-11-06,rice-30kg,319.33,415.67,15
 2026-11-07,rice-30kg,319.33,366.67,15
 2026-11-08,rice-30kg,319.33,366.67,15
@@ -459,6 +478,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,rice-30kg,312.67,356.0,15
 2026-11-27,rice-30kg,312.67,356.0,15
 2026-11-28,rice-30kg,312.67,356.0,15
+2026-11-29,rice-30kg,312.67,356.0,15
 2026-11-06,rooibos-tea-bag,8.24,10.0,15
 2026-11-07,rooibos-tea-bag,8.24,9.71,15
 2026-11-08,rooibos-tea-bag,8.24,9.71,15
@@ -482,6 +502,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,rooibos-tea-bag,8.5,9.83,15
 2026-11-27,rooibos-tea-bag,8.5,9.83,15
 2026-11-28,rooibos-tea-bag,8.5,9.9,15
+2026-11-29,rooibos-tea-bag,8.5,9.9,15
 2026-11-06,sparkling-water,98.75,118.33,15
 2026-11-07,sparkling-water,98.75,118.33,15
 2026-11-08,sparkling-water,98.75,118.33,15
@@ -505,6 +526,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,sparkling-water,106.25,118.33,15
 2026-11-27,sparkling-water,106.25,118.33,15
 2026-11-28,sparkling-water,106.25,118.33,15
+2026-11-29,sparkling-water,106.25,118.33,15
 2026-11-06,sparkling-water-1l,98.75,111.67,15
 2026-11-07,sparkling-water-1l,98.75,111.67,15
 2026-11-08,sparkling-water-1l,98.75,111.67,15
@@ -528,6 +550,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,sparkling-water-1l,98.75,111.67,15
 2026-11-27,sparkling-water-1l,98.75,111.67,15
 2026-11-28,sparkling-water-1l,98.75,111.67,15
+2026-11-29,sparkling-water-1l,98.75,111.67,15
 2026-11-06,trash-bag-45l,7.66,14.72,13
 2026-11-07,trash-bag-45l,7.66,14.72,13
 2026-11-08,trash-bag-45l,7.66,14.72,13
@@ -551,6 +574,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,trash-bag-45l,7.66,14.72,15
 2026-11-27,trash-bag-45l,7.66,14.72,15
 2026-11-28,trash-bag-45l,7.66,14.72,15
+2026-11-29,trash-bag-45l,7.66,14.72,15
 2026-11-06,tuna-can,140.42,172.88,10
 2026-11-07,tuna-can,140.42,172.88,10
 2026-11-08,tuna-can,140.42,180.0,7
@@ -582,6 +606,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,water-2l,64.5,80.79,15
 2026-11-27,water-2l,64.5,80.79,15
 2026-11-28,water-2l,64.5,80.79,15
+2026-11-29,water-2l,64.5,80.79,15
 2026-11-06,water-500ml,94.58,104.17,15
 2026-11-07,water-500ml,94.58,104.17,15
 2026-11-08,water-500ml,94.58,104.17,15
@@ -605,3 +630,4 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-11-26,water-500ml,91.04,108.0,15
 2026-11-27,water-500ml,91.04,108.0,15
 2026-11-28,water-500ml,91.04,108.0,15
+2026-11-29,water-500ml,91.04,108.0,15
