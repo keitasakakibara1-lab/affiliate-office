@@ -5,8 +5,8 @@
       "status": "「ワイヤレスマウス 静音」を企画済み"
     },
     "researcher": {
-      "done": 854,
-      "status": "「キャットフード 成猫 2kg」: 取得90件→種類が合う90件→内容量を確認84件→掲載15件（極端な値0件を除外）"
+      "done": 878,
+      "status": "「キャットフード 成猫 2kg」: 取得90件→種類が合う90件→内容量を確認85件→掲載15件（極端な値0件を除外）"
     },
     "writer": {
       "done": 10,
@@ -17,275 +17,15 @@
       "status": "審査通過"
     },
     "designer": {
-      "done": 860,
+      "done": 884,
       "status": "ランキング rank-cat-food を更新（状態: pending）"
     },
     "analyst": {
-      "done": 46,
+      "done": 47,
       "status": "収益を集計済み"
     }
   },
   "log": [
-    {
-      "t": "12/04 19:58",
-      "agent": "designer",
-      "msg": "ランキング rank-pasta-dry を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:58",
-      "agent": "researcher",
-      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「鶏むね肉 2kg」: 取得29件→種類が合う14件→内容量を確認13件→掲載13件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-chicken-breast を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「薄力粉 1kg」: 取得32件→種類が合う27件→内容量を確認21件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-flour-soft を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Mサイズ」: 取得14件→種類が合う12件→内容量を確認7件→掲載6件（極端な値1件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-m を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Lサイズ」: 取得20件→種類が合う17件→内容量を確認6件→掲載6件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-l を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「洗濯洗剤 詰め替え 大容量」: 取得90件→種類が合う51件→内容量を確認17件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-detergent-laundry を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「食器用洗剤 詰め替え」: 取得90件→種類が合う89件→内容量を確認12件→掲載12件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-detergent-dish を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "researcher",
-      "msg": "「ゴミ袋 45L 100枚」: 取得18件→種類が合う18件→内容量を確認15件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 19:59",
-      "agent": "designer",
-      "msg": "ランキング rank-trash-bag-45l を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "researcher",
-      "msg": "「単3 乾電池 アルカリ 20本」: 取得31件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "designer",
-      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "researcher",
-      "msg": "「不織布マスク 100枚」: 取得68件→種類が合う24件→内容量を確認19件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "designer",
-      "msg": "ランキング rank-mask-nonwoven を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "researcher",
-      "msg": "「ドッグフード 成犬 5kg」: 取得90件→種類が合う86件→内容量を確認77件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "designer",
-      "msg": "ランキング rank-dog-food を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "researcher",
-      "msg": "「キャットフード 成猫 2kg」: 取得90件→種類が合う90件→内容量を確認85件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "designer",
-      "msg": "ランキング rank-cat-food を更新（状態: pending）"
-    },
-    {
-      "t": "12/04 20:00",
-      "agent": "analyst",
-      "msg": "累計報酬0円・成果0件（実績データなし）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "researcher",
-      "msg": "「炭酸水 500ml 24本」: 取得90件→種類が合う47件→内容量を確認40件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "designer",
-      "msg": "ランキング rank-sparkling-water を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "researcher",
-      "msg": "「炭酸水 1L 12本」: 取得35件→種類が合う27件→内容量を確認26件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "designer",
-      "msg": "ランキング rank-sparkling-water-1l を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 2L 12本」: 取得90件→種類が合う80件→内容量を確認69件→掲載15件（極端な値1件を除外）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "designer",
-      "msg": "ランキング rank-water-2l を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 500ml 24本」: 取得90件→種類が合う67件→内容量を確認65件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "designer",
-      "msg": "ランキング rank-water-500ml を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "researcher",
-      "msg": "「お茶 ペットボトル 500ml 24本」: 取得90件→種類が合う74件→内容量を確認56件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:22",
-      "agent": "designer",
-      "msg": "ランキング rank-green-tea-bottle を更新（状態: pending）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「麦茶 ティーバッグ 大容量」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「紅茶 ティーバッグ」: 取得90件→種類が合う58件→内容量を確認34件→掲載15件（極端な値5件を除外）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "designer",
-      "msg": "ランキング rank-black-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「ルイボスティー ティーバッグ」: 取得90件→種類が合う89件→内容量を確認54件→掲載15件（極端な値2件を除外）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "designer",
-      "msg": "ランキング rank-rooibos-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「コーヒー ドリップバッグ」: 取得90件→種類が合う75件→内容量を確認58件→掲載15件（極端な値8件を除外）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "designer",
-      "msg": "ランキング rank-drip-coffee を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「コーヒー豆 1kg」: 取得90件→種類が合う86件→内容量を確認57件→掲載15件（極端な値1件を除外）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "designer",
-      "msg": "ランキング rank-coffee-beans を更新（状態: pending）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "researcher",
-      "msg": "「米 10kg」: 取得90件→種類が合う82件→内容量を確認60件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:23",
-      "agent": "designer",
-      "msg": "ランキング rank-rice-10kg を更新（状態: published）"
-    },
-    {
-      "t": "12/05 12:24",
-      "agent": "researcher",
-      "msg": "「米 30kg」: 取得90件→種類が合う82件→内容量を確認50件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/05 12:24",
-      "agent": "designer",
-      "msg": "ランキング rank-rice-30kg を更新（状態: pending）"
-    },
-    {
-      "t": "12/05 12:24",
-      "agent": "researcher",
-      "msg": "「パスタ 乾麺 5kg」: 取得19件→種類が合う16件→内容量を確認15件→掲載15件（極端な値0件を除外）"
-    },
     {
       "t": "12/05 12:24",
       "agent": "designer",
@@ -423,6 +163,266 @@
     },
     {
       "t": "12/05 12:25",
+      "agent": "analyst",
+      "msg": "累計報酬0円・成果0件（実績データなし）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "researcher",
+      "msg": "「炭酸水 500ml 24本」: 取得90件→種類が合う51件→内容量を確認45件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "designer",
+      "msg": "ランキング rank-sparkling-water を更新（状態: published）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "researcher",
+      "msg": "「炭酸水 1L 12本」: 取得35件→種類が合う27件→内容量を確認27件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "designer",
+      "msg": "ランキング rank-sparkling-water-1l を更新（状態: published）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 2L 12本」: 取得90件→種類が合う80件→内容量を確認69件→掲載15件（極端な値1件を除外）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "designer",
+      "msg": "ランキング rank-water-2l を更新（状態: published）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 500ml 24本」: 取得90件→種類が合う67件→内容量を確認64件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 11:59",
+      "agent": "designer",
+      "msg": "ランキング rank-water-500ml を更新（状態: published）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「お茶 ペットボトル 500ml 24本」: 取得90件→種類が合う74件→内容量を確認56件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-green-tea-bottle を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「麦茶 ティーバッグ 大容量」は内容量を確認できた商品が4件のみ。更新を見送り"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「紅茶 ティーバッグ」: 取得90件→種類が合う58件→内容量を確認30件→掲載15件（極端な値5件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-black-tea-bag を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「ルイボスティー ティーバッグ」: 取得90件→種類が合う89件→内容量を確認54件→掲載15件（極端な値2件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-rooibos-tea-bag を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「コーヒー ドリップバッグ」: 取得90件→種類が合う75件→内容量を確認58件→掲載15件（極端な値8件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-drip-coffee を更新（状態: published）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「コーヒー豆 1kg」: 取得90件→種類が合う86件→内容量を確認57件→掲載15件（極端な値1件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-coffee-beans を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「米 10kg」: 取得90件→種類が合う82件→内容量を確認60件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-rice-10kg を更新（状態: published）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「米 30kg」: 取得90件→種類が合う82件→内容量を確認50件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-rice-30kg を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "researcher",
+      "msg": "「パスタ 乾麺 5kg」: 取得19件→種類が合う16件→内容量を確認15件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:00",
+      "agent": "designer",
+      "msg": "ランキング rank-pasta-dry を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「鶏むね肉 2kg」: 取得28件→種類が合う14件→内容量を確認13件→掲載13件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-chicken-breast を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「薄力粉 1kg」: 取得31件→種類が合う26件→内容量を確認20件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-flour-soft を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Mサイズ」: 取得13件→種類が合う11件→内容量を確認7件→掲載6件（極端な値1件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-diaper-pants-m を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Lサイズ」: 取得19件→種類が合う16件→内容量を確認6件→掲載6件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-diaper-pants-l を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「洗濯洗剤 詰め替え 大容量」: 取得90件→種類が合う52件→内容量を確認15件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-detergent-laundry を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「食器用洗剤 詰め替え」: 取得90件→種類が合う89件→内容量を確認12件→掲載12件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-detergent-dish を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「ゴミ袋 45L 100枚」: 取得19件→種類が合う19件→内容量を確認15件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-trash-bag-45l を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "researcher",
+      "msg": "「単3 乾電池 アルカリ 20本」: 取得31件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:01",
+      "agent": "designer",
+      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "researcher",
+      "msg": "「不織布マスク 100枚」: 取得68件→種類が合う24件→内容量を確認19件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "designer",
+      "msg": "ランキング rank-mask-nonwoven を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "researcher",
+      "msg": "「ドッグフード 成犬 5kg」: 取得90件→種類が合う86件→内容量を確認77件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "designer",
+      "msg": "ランキング rank-dog-food を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "researcher",
+      "msg": "「キャットフード 成猫 2kg」: 取得90件→種類が合う90件→内容量を確認85件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/06 12:02",
+      "agent": "designer",
+      "msg": "ランキング rank-cat-food を更新（状態: pending）"
+    },
+    {
+      "t": "12/06 12:02",
       "agent": "analyst",
       "msg": "累計報酬0円・成果0件（実績データなし）"
     }
@@ -1770,29 +1770,29 @@
           "price": 1000,
           "shop": "暮らし健康ネット館",
           "review_avg": 4.6,
-          "review_count": 1424,
+          "review_count": 1427,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.qyx0v89d.g00qhoao.qyx0w3cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F312012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10220307%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/viby2/imgrc0111617325.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 83.33333333333333,
           "code": "kurashikenkou:10220307",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】炭酸水 500ml 48本 (24本×2ケース) 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK ZAO SODA",
+          "name": "【SALE2,370円〜※12/11 10:59まで】炭酸水 500ml 48本 (24本×2ケース) 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK ZAO SODA",
           "price": 2370,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.65,
-          "review_count": 18582,
+          "review_count": 18591,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000022%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/ume48_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 24.0,
           "unit_price": 98.75,
           "code": "lifedrinkcompany:10000022",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2370
         },
         {
@@ -1800,14 +1800,14 @@
           "price": 1280,
           "shop": "アイリスオーヤマ公式 楽天市場店",
           "review_avg": 4.6,
-          "review_count": 4133,
+          "review_count": 4137,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.qyx0v15c.g00t3zto.qyx0w797/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F312010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10158174%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/talent/crystalspark/312010_312012_rg.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 106.66666666666667,
           "code": "irisplaza-r:10158174",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -1815,14 +1815,14 @@
           "price": 1320,
           "shop": "暮らし健康ネット館",
           "review_avg": 4.61,
-          "review_count": 1789,
+          "review_count": 1791,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.qyx0v89d.g00qhoao.qyx0w3cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F310791%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10201356%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/jisyakura2/ranking_310791.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 110.0,
           "code": "kurashikenkou:10201356",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1280
         },
         {
@@ -1837,7 +1837,7 @@
           "total": 24.0,
           "unit_price": 111.66666666666667,
           "code": "izmic-ec:10096178",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2680
         },
         {
@@ -1845,14 +1845,14 @@
           "price": 1377,
           "shop": "楽天オリジナル",
           "review_avg": 4.61,
-          "review_count": 2590,
+          "review_count": 2595,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uqzro.qyx0vda9.g00uqzro.qyx0wbd8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenoriginal-daily%2Fro-b-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenoriginal-daily%2Fi%2F10000001%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenoriginal-daily/cabinet/item/water/ro-b-002_2610_00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 114.75,
           "code": "rakutenoriginal-daily:10000001",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1377
         },
         {
@@ -1867,7 +1867,7 @@
           "total": 12.0,
           "unit_price": 115.0,
           "code": "voltsparkling:10000000",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1380
         },
         {
@@ -1882,7 +1882,7 @@
           "total": 24.0,
           "unit_price": 115.83333333333333,
           "code": "irisplaza-r:10158173",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2780
         },
         {
@@ -1897,7 +1897,7 @@
           "total": 24.0,
           "unit_price": 118.33333333333333,
           "code": "kurashikenkou:10201845",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2840
         },
         {
@@ -1905,14 +1905,14 @@
           "price": 1420,
           "shop": "アイリスオーヤマ公式 楽天市場店",
           "review_avg": 4.58,
-          "review_count": 2808,
+          "review_count": 2810,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.qyx0v15c.g00t3zto.qyx0w797/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F310791%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10133643%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/12096888/311102.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 118.33333333333333,
           "code": "irisplaza-r:10133643",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1420
         },
         {
@@ -1920,29 +1920,29 @@
           "price": 1420,
           "shop": "便利生活 マイルーム",
           "review_avg": 4.53,
-          "review_count": 339,
+          "review_count": 340,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.qyx0vf7d.g00prkeo.qyx0wca7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7165250%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10178699%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tooitsuka1/310791.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 118.33333333333333,
           "code": "enetroom:10178699",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 1420
         },
         {
-          "name": "【12/5新規限定！25％OFFクーポン】炭酸水 500ml 24本 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム ラベルレス 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK　ZAO SODA",
+          "name": "【15%OFFクーポンあり※12/11 1:59まで】炭酸水 500ml 24本 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム ラベルレス 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK　ZAO SODA",
           "price": 1429,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.68,
-          "review_count": 53348,
+          "review_count": 53361,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000004%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/ume24_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 12.0,
           "unit_price": 119.08333333333333,
           "code": "lifedrinkcompany:10000004",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1429
         },
         {
@@ -1957,7 +1957,7 @@
           "total": 24.0,
           "unit_price": 120.41666666666667,
           "code": "likaman:10035892",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2890
         },
         {
@@ -1965,14 +1965,14 @@
           "price": 2960,
           "shop": "暮らし健康ネット館",
           "review_avg": 4.54,
-          "review_count": 653,
+          "review_count": 654,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.qyx0v89d.g00qhoao.qyx0w3cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F310997-c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10214605%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11663202/13792743/1929630_enet.jpg?_ex=128x128",
           "postage": "込み",
           "total": 24.0,
           "unit_price": 123.33333333333333,
           "code": "kurashikenkou:10214605",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2960
         },
         {
@@ -1987,14 +1987,14 @@
           "total": 12.0,
           "unit_price": 126.66666666666667,
           "code": "k-home:10084344",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1520
         }
       ],
-      "fetched": 47,
-      "confirmed": 40,
+      "fetched": 51,
+      "confirmed": 45,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:22 JST",
+      "updated": "2026-12-06 11:59 JST",
       "status": "published"
     },
     "rank-drip-coffee": {
@@ -2015,21 +2015,6 @@
       "default_qty": 60,
       "items": [
         {
-          "name": "数量限定！送料無料 訳ありドリップコーヒー 200袋入り　カフェ工房",
-          "price": 5346,
-          "shop": "カフェ工房",
-          "review_avg": 4.46,
-          "review_count": 3750,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00q80eo.qyx0v345.g00q80eo.qyx0wce8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcafekobo%2F4137r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcafekobo%2Fi%2F10001130%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cafekobo/cabinet/shohin/4137/4137r.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 200.0,
-          "unit_price": 26.73,
-          "code": "cafekobo:10001130",
-          "n_seen": 21,
-          "low_seen": 5346
-        },
-        {
           "name": "【楽天スーパーSALE P5倍】【毎日お得】UCC 職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド 216杯分(36杯×6個)",
           "price": 6860,
           "shop": "UCC公式オンラインストア",
@@ -2041,7 +2026,7 @@
           "total": 216.0,
           "unit_price": 31.75925925925926,
           "code": "coffeestyleucc:10001451",
-          "n_seen": 22,
+          "n_seen": 23,
           "low_seen": 6860
         },
         {
@@ -2049,14 +2034,14 @@
           "price": 5980,
           "shop": "神戸BaySideCafe",
           "review_avg": 4.62,
-          "review_count": 1518,
+          "review_count": 1521,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q07jo.qyx0v2d5.g00q07jo.qyx0w726/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobebayside%2F10001258%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobebayside%2Fi%2F10001258%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobebayside/cabinet/00346265/imgrc0101160190.jpg?_ex=128x128",
           "postage": "込み",
           "total": 180.0,
           "unit_price": 33.22222222222222,
           "code": "kobebayside:10001258",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5980
         },
         {
@@ -2071,7 +2056,7 @@
           "total": 250.0,
           "unit_price": 34.56,
           "code": "cafekobo:10000916",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 8640
         },
         {
@@ -2086,7 +2071,7 @@
           "total": 200.0,
           "unit_price": 34.9,
           "code": "cafekobo:10000000",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6980
         },
         {
@@ -2101,7 +2086,7 @@
           "total": 150.0,
           "unit_price": 35.94,
           "code": "dripcoffee:10000493",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5391
         },
         {
@@ -2116,7 +2101,7 @@
           "total": 100.0,
           "unit_price": 35.99,
           "code": "dripcoffee:10000005",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3599
         },
         {
@@ -2131,7 +2116,7 @@
           "total": 180.0,
           "unit_price": 36.0,
           "code": "kobebayside:10000378",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6480
         },
         {
@@ -2146,7 +2131,7 @@
           "total": 100.0,
           "unit_price": 36.97,
           "code": "soukaidrink:10012308",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3697
         },
         {
@@ -2161,7 +2146,7 @@
           "total": 40.0,
           "unit_price": 37.25,
           "code": "gourmetcoffee:10007552",
-          "n_seen": 16,
+          "n_seen": 17,
           "low_seen": 1490
         },
         {
@@ -2169,14 +2154,14 @@
           "price": 3779,
           "shop": "DRIP COFFEE FACTORY",
           "review_avg": 4.65,
-          "review_count": 3851,
+          "review_count": 3853,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbhoo.qyx0vf27.g00tbhoo.qyx0wf6c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2F0400003241910%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdripcoffee%2Fi%2F10000044%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/limited/dp_assort/4571621610108_ne10p.jpg?_ex=128x128",
           "postage": "別",
           "total": 100.0,
           "unit_price": 37.79,
           "code": "dripcoffee:10000044",
-          "n_seen": 14,
+          "n_seen": 15,
           "low_seen": 3569
         },
         {
@@ -2191,7 +2176,7 @@
           "total": 150.0,
           "unit_price": 37.8,
           "code": "onestep:10077334",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5670
         },
         {
@@ -2206,7 +2191,7 @@
           "total": 200.0,
           "unit_price": 39.85,
           "code": "gourmetcoffee:10007199",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7970
         },
         {
@@ -2214,15 +2199,30 @@
           "price": 7990,
           "shop": "澤井珈琲Beans&Leaf",
           "review_avg": 4.82,
-          "review_count": 3477,
+          "review_count": 3478,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00powbo.qyx0v34c.g00powbo.qyx0w5ca/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fosechi-200set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10004043%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261204/sale/osechi-200set_01.jpg?_ex=128x128",
           "postage": "込み",
           "total": 200.0,
           "unit_price": 39.95,
           "code": "sawaicoffee-tea:10004043",
-          "n_seen": 10,
+          "n_seen": 11,
           "low_seen": 7990
+        },
+        {
+          "name": "送料無料 ドリップコーヒー モカ100％（ 10g×100袋 ）【カフェ工房】",
+          "price": 3996,
+          "shop": "カフェ工房",
+          "review_avg": 4.56,
+          "review_count": 264,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00q80eo.qyx0v345.g00q80eo.qyx0wce8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcafekobo%2F4082%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcafekobo%2Fi%2F10000383%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cafekobo/cabinet/item/4082_1_2210.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 100.0,
+          "unit_price": 39.96,
+          "code": "cafekobo:10000383",
+          "n_seen": 20,
+          "low_seen": 3996
         },
         {
           "name": "【スーパーSALE 割引】 澤井珈琲｜送料無料 ドリップバッグ コーヒー 珈琲 \"香ばしく程よい苦味。2種のドリップパックを飲み比べ\" ドリップコーヒー ビタークラシック・ビターゴールド 100袋 メガ盛り 大容量 苦味 濃 ブラジル グアテマラ 中強煎り 深煎り 【RD】【TS】",
@@ -2236,14 +2236,14 @@
           "total": 100.0,
           "unit_price": 39.99,
           "code": "sawaicoffee-tea:10005067",
-          "n_seen": 14,
+          "n_seen": 15,
           "low_seen": 3999
         }
       ],
       "fetched": 75,
       "confirmed": 58,
       "excluded_outlier": 8,
-      "updated": "2026-12-05 12:23 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "published"
     },
     "rank-sparkling-water-1l": {
@@ -2275,7 +2275,7 @@
           "total": 24.0,
           "unit_price": 98.75,
           "code": "likaman:10038282",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2370
         },
         {
@@ -2290,7 +2290,7 @@
           "total": 24.0,
           "unit_price": 103.33333333333333,
           "code": "izmic-ec:10115687",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2480
         },
         {
@@ -2305,7 +2305,7 @@
           "total": 24.0,
           "unit_price": 103.33333333333333,
           "code": "izmic-ec02:10048323",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2480
         },
         {
@@ -2320,7 +2320,7 @@
           "total": 24.0,
           "unit_price": 103.33333333333333,
           "code": "izmic-ec:10127923",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2480
         },
         {
@@ -2335,7 +2335,7 @@
           "total": 24.0,
           "unit_price": 110.25,
           "code": "aburajin:10014567",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2646
         },
         {
@@ -2350,7 +2350,7 @@
           "total": 24.0,
           "unit_price": 111.25,
           "code": "izmic-ec:10091637",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2670
         },
         {
@@ -2365,7 +2365,7 @@
           "total": 24.0,
           "unit_price": 111.25,
           "code": "izmic-ec:10169892",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2670
         },
         {
@@ -2380,7 +2380,7 @@
           "total": 24.0,
           "unit_price": 112.41666666666667,
           "code": "izmic-ec02:10045788",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2698
         },
         {
@@ -2395,7 +2395,7 @@
           "total": 24.0,
           "unit_price": 115.83333333333333,
           "code": "izmic-ec:10103269",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2680
         },
         {
@@ -2410,7 +2410,7 @@
           "total": 24.0,
           "unit_price": 119.25,
           "code": "aburajin:10000554",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2862
         },
         {
@@ -2425,7 +2425,7 @@
           "total": 24.0,
           "unit_price": 119.25,
           "code": "whisky:10006882",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2862
         },
         {
@@ -2440,7 +2440,7 @@
           "total": 12.0,
           "unit_price": 129.16666666666666,
           "code": "likaman:10038281",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1550
         },
         {
@@ -2455,7 +2455,7 @@
           "total": 12.0,
           "unit_price": 133.16666666666666,
           "code": "aburajin:10000553",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1598
         },
         {
@@ -2470,7 +2470,7 @@
           "total": 12.0,
           "unit_price": 133.16666666666666,
           "code": "aburajin:10014566",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1598
         },
         {
@@ -2485,14 +2485,14 @@
           "total": 12.0,
           "unit_price": 135.0,
           "code": "izmic-ec:10091636",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1620
         }
       ],
       "fetched": 27,
-      "confirmed": 26,
+      "confirmed": 27,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:22 JST",
+      "updated": "2026-12-06 11:59 JST",
       "status": "published"
     },
     "rank-water-2l": {
@@ -2517,14 +2517,14 @@
           "price": 1548,
           "shop": "わいわい卓杯便",
           "review_avg": 4.27,
-          "review_count": 224,
+          "review_count": 225,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6kho.qyx0vd89.g00t6kho.qyx0wbfd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyytakuhaibin%2F83004275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyytakuhaibin%2Fi%2F10004495%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yytakuhaibin/cabinet/83004275.jpg?_ex=128x128",
           "postage": "別",
           "total": 24.0,
           "unit_price": 64.5,
           "code": "yytakuhaibin:10004495",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1548
         },
         {
@@ -2539,7 +2539,7 @@
           "total": 24.0,
           "unit_price": 68.58333333333333,
           "code": "sake-makino:10001805",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 1646
         },
         {
@@ -2553,7 +2553,9 @@
           "postage": "込み",
           "total": 24.0,
           "unit_price": 76.5,
-          "code": "cocodecow:10778153"
+          "code": "cocodecow:10778153",
+          "n_seen": 3,
+          "low_seen": 1836
         },
         {
           "name": "ミネラルウォーター 2L 12本 送料無料 霧島 天然水『送料無料（一部地域除く）』",
@@ -2567,7 +2569,7 @@
           "total": 24.0,
           "unit_price": 78.33333333333333,
           "code": "onestep:10418941",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1880
         },
         {
@@ -2582,7 +2584,7 @@
           "total": 24.0,
           "unit_price": 78.66666666666667,
           "code": "cocodecow:10058666",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1888
         },
         {
@@ -2597,7 +2599,7 @@
           "total": 24.0,
           "unit_price": 79.91666666666667,
           "code": "onestep:10045575",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1918
         },
         {
@@ -2612,7 +2614,7 @@
           "total": 24.0,
           "unit_price": 80.79166666666667,
           "code": "misonoya:10055601",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1939
         },
         {
@@ -2627,7 +2629,7 @@
           "total": 24.0,
           "unit_price": 80.79166666666667,
           "code": "misonoya:10051383",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1939
         },
         {
@@ -2642,7 +2644,7 @@
           "total": 24.0,
           "unit_price": 80.79166666666667,
           "code": "nozomi-market:10046562",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1939
         },
         {
@@ -2657,7 +2659,7 @@
           "total": 24.0,
           "unit_price": 80.79166666666667,
           "code": "misono-support:10102938",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1939
         },
         {
@@ -2672,7 +2674,7 @@
           "total": 24.0,
           "unit_price": 81.25,
           "code": "kurashikenkou:10188152",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 1940
         },
         {
@@ -2687,7 +2689,7 @@
           "total": 24.0,
           "unit_price": 81.25,
           "code": "k-home:10073310",
-          "n_seen": 14,
+          "n_seen": 15,
           "low_seen": 1940
         },
         {
@@ -2702,7 +2704,7 @@
           "total": 24.0,
           "unit_price": 81.25,
           "code": "kurastyle:10004696",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1950
         },
         {
@@ -2717,11 +2719,11 @@
           "total": 24.0,
           "unit_price": 81.66666666666667,
           "code": "jyonetsubatake:10000166",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1960
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】水 2リットル 国産 ミネラルウォーター 彩水-あやみず- やさしい軟水 2L × 12本 ケース ペットボトル 送料無料※一部地域除く LDC 自然の恵み天然水 ライフドリンクカンパニー LIFEDRINK 天然水 飲料水 軟水 備蓄用 非常用",
+          "name": "水 2リットル 国産 ミネラルウォーター 彩水-あやみず- やさしい軟水 2L × 12本 ケース ペットボトル 送料無料※一部地域除く LDC 自然の恵み天然水 ライフドリンクカンパニー LIFEDRINK 天然水 飲料水 軟水 備蓄用 非常用",
           "price": 1960,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.68,
@@ -2732,14 +2734,14 @@
           "total": 24.0,
           "unit_price": 81.66666666666667,
           "code": "lifedrinkcompany:10000020",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1960
         }
       ],
       "fetched": 80,
       "confirmed": 69,
       "excluded_outlier": 1,
-      "updated": "2026-12-05 12:22 JST",
+      "updated": "2026-12-06 11:59 JST",
       "status": "published"
     },
     "rank-water-500ml": {
@@ -2770,95 +2772,67 @@
           "total": 24.0,
           "unit_price": 91.04166666666667,
           "code": "sake-makino:10065737",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 2185
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】水 ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml 48本 送料無料※一部地域除く ペットボトル ラベルレス ライフドリンクカンパニー LIFEDRINK 国産 天然水 軟水 備蓄水 非常用 (※採水地指定不可）",
+          "name": "【最安値に挑戦中！2,270円※12/11 10:59まで】水 ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml 48本 送料無料※一部地域除く ペットボトル ラベルレス ライフドリンクカンパニー LIFEDRINK 国産 天然水 軟水 備蓄水 非常用 (※採水地指定不可）",
           "price": 2270,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.68,
-          "review_count": 4172,
+          "review_count": 4174,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayamizu-500-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000014%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/mizu48_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 24.0,
           "unit_price": 94.58333333333333,
           "code": "lifedrinkcompany:10000014",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2260
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】国産ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml×24本 送料無料※一部地域除く ライフドリンクカンパニー LIFEDRINK 水 ラベルレス 天然水 飲料水 軟水 備蓄水 非常用（※採水地指定不可）",
+          "name": "【最安値に挑戦中！1,150円※12/11 10:59まで】国産ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml×24本 送料無料※一部地域除く ライフドリンクカンパニー LIFEDRINK 水 ラベルレス 天然水 飲料水 軟水 備蓄水 非常用（※採水地指定不可）",
           "price": 1150,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.72,
-          "review_count": 3865,
+          "review_count": 3870,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayamizu-500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000013%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/mizu24_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 12.0,
           "unit_price": 95.83333333333333,
           "code": "lifedrinkcompany:10000013",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 1150
         },
         {
-          "name": "【 ラベルレス 】国産 ミネラルウォーター ピュアの森 水 500ml 24本 2箱【計48本】軟水 天然水 断食【 送料無料 】【 楽天グルメ大賞2020受賞 】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
-          "price": 2450,
-          "shop": "クリックル【水・ソフトドリンク】",
-          "review_avg": 4.78,
-          "review_count": 6003,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rtx1o.qyx0v86a.g00rtx1o.qyx0wcb5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsktadv%2Fpure500water48labelless%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsktadv%2Fi%2F10001169%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sktadv/cabinet/victory/pmori_less_50048s.jpg?_ex=128x128",
+          "name": "友桝飲料 蛍の郷の天然水 ミネラルウォーター ペット 500ml×24本×2ケース (48本) 飲料 天然水 水 岐阜県 長良川 【送料無料※一部地域は除く】",
+          "price": 2420,
+          "shop": "イズミックワールド",
+          "review_avg": 4.66,
+          "review_count": 87,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjp9o.qyx0v04b.g00pjp9o.qyx0w7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fizmic-ec%2F663429-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fizmic-ec%2Fi%2F10164357%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/izmic-ec/cabinet/drink2019051002/663429-02.jpg?_ex=128x128",
           "postage": "別",
           "total": 24.0,
-          "unit_price": 102.08333333333333,
-          "code": "sktadv:10001169",
-          "n_seen": 27,
-          "low_seen": 2290
-        },
-        {
-          "name": "【 ラベルレス 】国産 ミネラルウォーター ピュアの森 水 500ml 24本 2箱【計48本】軟水 天然水 断食【 送料無料 】【 楽天グルメ大賞2020受賞 】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
-          "price": 2450,
-          "shop": "クリックルプラス楽天市場店",
-          "review_avg": 4.79,
-          "review_count": 1022,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00txfto.qyx0v1b3.g00txfto.qyx0w1b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcliqleplus%2Fpure500water48labelless%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcliqleplus%2Fi%2F10000546%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cliqleplus/cabinet/victory/pmori_less_50048s.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 24.0,
-          "unit_price": 102.08333333333333,
-          "code": "cliqleplus:10000546",
-          "n_seen": 27,
-          "low_seen": 2290
-        },
-        {
-          "name": "【 ラベルレス 】国産 ピュアの森 水 500ml 24本 2箱【計48本】軟水 水断食 断食 【 送料無料 】【楽天グルメ大賞2020受賞】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
-          "price": 2450,
-          "shop": "クリックル【水・ソフトドリンク】",
-          "review_avg": 4.82,
-          "review_count": 202,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rtx1o.qyx0v86a.g00rtx1o.qyx0wcb5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsktadv%2Fpure-labelless50048%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsktadv%2Fi%2F10001275%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sktadv/cabinet/victory/pmori_less_50048s.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 24.0,
-          "unit_price": 102.08333333333333,
-          "code": "sktadv:10001275"
+          "unit_price": 100.83333333333333,
+          "code": "izmic-ec:10164357",
+          "n_seen": 19,
+          "low_seen": 2420
         },
         {
           "name": "水 天然水 500ml 24本 ペットボトル 蛍の郷の天然水500ml 天然水 ミネラルウォーター 水 軟水 500ml 岐阜県 名水百選 長良川 【D】 【代引不可】",
           "price": 1230,
           "shop": "暮らし健康ネット館",
-          "review_avg": 4.57,
-          "review_count": 105,
+          "review_avg": 4.58,
+          "review_count": 107,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.qyx0v89d.g00qhoao.qyx0w3cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7245531%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10212438%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/description/09592667/7245531_b.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 102.5,
           "code": "kurashikenkou:10212438",
-          "n_seen": 23,
+          "n_seen": 24,
           "low_seen": 1230
         },
         {
@@ -2873,7 +2847,7 @@
           "total": 24.0,
           "unit_price": 103.33333333333333,
           "code": "sktadv:10000628",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2380
         },
         {
@@ -2887,22 +2861,39 @@
           "postage": "別",
           "total": 24.0,
           "unit_price": 103.33333333333333,
-          "code": "sktadv:10000636"
+          "code": "sktadv:10000636",
+          "n_seen": 3,
+          "low_seen": 2480
         },
         {
           "name": "期間限定セール【【楽天オリジナル】水 500ml×24本 天然水 ラベルレス ミネラルウォーター 飲料水 まとめ買い 安い 業務用 家庭用 大容量 オフィス コスパ最強 熱中症対策　500ml 24本",
           "price": 1244,
           "shop": "楽天オリジナル",
           "review_avg": 4.69,
-          "review_count": 2597,
+          "review_count": 2601,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uqzro.qyx0vda9.g00uqzro.qyx0wbd8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenoriginal-daily%2Fro-b-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenoriginal-daily%2Fi%2F10000000%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenoriginal-daily/cabinet/item/water/ro-b-001_2610_00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 103.66666666666667,
           "code": "rakutenoriginal-daily:10000000",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1244
+        },
+        {
+          "name": "【12/4 20:00〜12/11 1:59 エントリーでP5倍】水 ミネラルウォーター おいしい天然水 ラベルレス 500ml 48本 24本入 2ケース 東京酒粋 軟水 天然水 静岡 清水 ペットボトル エコ 送料無料",
+          "price": 2520,
+          "shop": "東京酒粋",
+          "review_avg": 4.71,
+          "review_count": 92,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tij4o.qyx0v1f7.g00tij4o.qyx0w494/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyo-shusui%2F8272131002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyo-shusui%2Fi%2F10005481%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tokyo-shusui/cabinet/07978348/07978387/20260618water1r.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 24.0,
+          "unit_price": 105.0,
+          "code": "tokyo-shusui:10005481",
+          "n_seen": 28,
+          "low_seen": 2520
         },
         {
           "name": "【国産】【バナジウム＆シリカ】★送料無料★※2ケースセット　富士清水　ラベルレス　バナジウム＆シリカ天然水　（24本＋24本）500mlPETセット　（48本）ミネラルウォーター 飲むシリカ 軟水 富士山のバナジウム天然水【国内名水】ミツウロコ",
@@ -2916,23 +2907,8 @@
           "total": 24.0,
           "unit_price": 108.0,
           "code": "sake-makino:10061604",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 2592
-        },
-        {
-          "name": "【 ラベルレス 】国産 ミネラルウォーター ピュアの森 水 500ml 24本 天然水 軟水 1ケース ファスティング 水断食 断食 【 送料無料 】【 楽天グルメ大賞2020受賞 】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
-          "price": 1300,
-          "shop": "クリックル【水・ソフトドリンク】",
-          "review_avg": 4.76,
-          "review_count": 1695,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rtx1o.qyx0v86a.g00rtx1o.qyx0wcb5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsktadv%2Fpure500water24labelless%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsktadv%2Fi%2F10001170%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sktadv/cabinet/victory/pmori_less_50024s.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 12.0,
-          "unit_price": 108.33333333333333,
-          "code": "sktadv:10001170",
-          "n_seen": 27,
-          "low_seen": 1250
         },
         {
           "name": "国産 ミネラルウォーター ピュアの森 水 500ml 24本 天然水 軟水 ペットボトル 1ケース ファスティング 水断食 断食 【 楽天グルメ大賞2020受賞 】【 送料無料 】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
@@ -2946,22 +2922,7 @@
           "total": 12.0,
           "unit_price": 108.33333333333333,
           "code": "sktadv:10000841",
-          "n_seen": 29,
-          "low_seen": 1250
-        },
-        {
-          "name": "【 ラベルレス 】国産 ミネラルウォーター ピュアの森 水 500ml 24本 天然水 軟水 1ケース ファスティング 水断食 断食 【 送料無料 】【 楽天グルメ大賞2020受賞 】 硝酸態窒素 亜硝酸態窒素 PFOS PFOA PFAS 検出限界以下",
-          "price": 1300,
-          "shop": "クリックルプラス楽天市場店",
-          "review_avg": 4.74,
-          "review_count": 297,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00txfto.qyx0v1b3.g00txfto.qyx0w1b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcliqleplus%2Fpure500water24labelless%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcliqleplus%2Fi%2F10000576%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cliqleplus/cabinet/victory/pmori_less_50024s.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 12.0,
-          "unit_price": 108.33333333333333,
-          "code": "cliqleplus:10000576",
-          "n_seen": 27,
+          "n_seen": 30,
           "low_seen": 1250
         },
         {
@@ -2976,14 +2937,59 @@
           "total": 12.0,
           "unit_price": 110.83333333333333,
           "code": "kurashikenkou:10184230",
-          "n_seen": 7,
+          "n_seen": 8,
           "low_seen": 1330
+        },
+        {
+          "name": "【バナジウム富士清水】★送料無料★※2ケースセット　富士清水　（24本＋24本）500mlPETセット　（48本）（ナチュラルミネラルウォーター・軟水・富士山のバナジウム天然水・飲料）ミツウロコビバレッジ",
+          "price": 2663,
+          "shop": "リカー問屋マキノ",
+          "review_avg": 4.58,
+          "review_count": 1021,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qjbao.qyx0vdfc.g00qjbao.qyx0w4f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-makino%2F10001120-12cop%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-makino%2Fi%2F10001961%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sake-makino/cabinet/00732467/imgrc0077449102.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 24.0,
+          "unit_price": 110.95833333333333,
+          "code": "sake-makino:10001961",
+          "n_seen": 18,
+          "low_seen": 2663
+        },
+        {
+          "name": "【国産】【バナジウム＆シリカ】★送料無料★※2ケースセット　富士清水　バナジウム＆シリカ天然水　（24本＋24本）500mlPETセット　（48本セット）（ミネラルウォーター）（飲むシリカ）（軟水）（富士山のバナジウム天然水）【国内名水】",
+          "price": 2668,
+          "shop": "リカー問屋マキノ",
+          "review_avg": 4.64,
+          "review_count": 188,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qjbao.qyx0vdfc.g00qjbao.qyx0w4f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-makino%2Fr-4582360042044-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-makino%2Fi%2F10061600%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sake-makino/cabinet/00732467/imgrc0126480241.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 24.0,
+          "unit_price": 111.16666666666667,
+          "code": "sake-makino:10061600",
+          "n_seen": 26,
+          "low_seen": 2668
+        },
+        {
+          "name": "水 24本 送料無料 LDC 自然の恵み天然水 500ml 水 非加熱 天然水 ミネラルウォーター 飲料水 買い置き ストック まとめ買い 500ml ペットボトル ライフドリンクカンパニー【D】【代引き不可】",
+          "price": 1360,
+          "shop": "暮らし健康ネット館",
+          "review_avg": 4.58,
+          "review_count": 238,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.qyx0v89d.g00qhoao.qyx0w3cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7159736%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10187730%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/tasya61/7159736_00.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 12.0,
+          "unit_price": 113.33333333333333,
+          "code": "kurashikenkou:10187730",
+          "n_seen": 14,
+          "low_seen": 1360
         }
       ],
       "fetched": 67,
-      "confirmed": 65,
+      "confirmed": 64,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:22 JST",
+      "updated": "2026-12-06 11:59 JST",
       "status": "published"
     },
     "rank-green-tea-bottle": {
@@ -3014,22 +3020,7 @@
           "total": 12.0,
           "unit_price": 104.16666666666667,
           "code": "k-home:10077063",
-          "n_seen": 29,
-          "low_seen": 1250
-        },
-        {
-          "name": "(最短賞味期限：2027年3月10日)お茶 500ml 24本 りょく 緑茶 麦茶 烏龍茶 ほうじ茶 ルイボスティー ジャスミン茶 ラベル無し ペットボトル 送料無料 アイリスオーヤマ 日本茶 ティー 飲料 ドリンク【代引不可】【飲料】",
-          "price": 1250,
-          "shop": "便利生活 マイルーム",
-          "review_avg": 4.76,
-          "review_count": 135,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.qyx0vf7d.g00prkeo.qyx0wca7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7174327%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10181185%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport08/12023616/imgrc0101312469.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 12.0,
-          "unit_price": 104.16666666666667,
-          "code": "enetroom:10181185",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1250
         },
         {
@@ -3044,37 +3035,52 @@
           "total": 12.0,
           "unit_price": 112.25,
           "code": "aburajin:10000568",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1347
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】緑茶 彩茶 - あやちゃ - 500ml×24本 お茶 ラベルレス 国産 中国産 送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK 日本茶 まとめ買い ライフドリンク",
+          "name": "【SALE1,349円※12/11 1:59まで】緑茶 彩茶 - あやちゃ - 500ml×24本 お茶 ラベルレス 国産 中国産 送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK 日本茶 まとめ買い ライフドリンク",
           "price": 1349,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.73,
-          "review_count": 9254,
+          "review_count": 9258,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayacha-500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000012%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/ryoku_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 12.0,
           "unit_price": 112.41666666666667,
           "code": "lifedrinkcompany:10000012",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1299
+        },
+        {
+          "name": "(最短賞味期限：2027年3月10日)お茶 500ml 24本 りょく 緑茶 麦茶 烏龍茶 ほうじ茶 ルイボスティー ジャスミン茶 ラベル無し ペットボトル 送料無料 アイリスオーヤマ 日本茶 ティー 飲料 ドリンク【代引不可】【飲料】",
+          "price": 1380,
+          "shop": "便利生活 マイルーム",
+          "review_avg": 4.76,
+          "review_count": 135,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.qyx0vf7d.g00prkeo.qyx0wca7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7174327%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10181185%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport08/12023616/imgrc0101312469.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 12.0,
+          "unit_price": 115.0,
+          "code": "enetroom:10181185",
+          "n_seen": 30,
+          "low_seen": 1250
         },
         {
           "name": "お茶 ペットボトル 500ml 24本 送料無料 麦茶 ペットボトル ラベルレス 24本 煎茶 緑茶 ほうじ茶 烏龍茶 ルイボスティー ジャスミン茶 ウーロン茶 ジャスミンティー ルイボス茶 むぎちゃ アイリスオーヤマ アイリスフーズ",
           "price": 1380,
           "shop": "健幸館",
-          "review_avg": 4.58,
-          "review_count": 102,
+          "review_avg": 4.54,
+          "review_count": 103,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rirmo.qyx0v7d1.g00rirmo.qyx0w9a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakarie%2F7262716%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakarie%2Fi%2F10168113%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/akarie/cabinet/tasya116/7258241.jpg?_ex=128x128",
           "postage": "込み",
           "total": 12.0,
           "unit_price": 115.0,
           "code": "akarie:10168113",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1350
         },
         {
@@ -3082,14 +3088,14 @@
           "price": 2850,
           "shop": "イズミックワールド",
           "review_avg": 4.82,
-          "review_count": 347,
+          "review_count": 348,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjp9o.qyx0v04b.g00pjp9o.qyx0w7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fizmic-ec%2F672739-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fizmic-ec%2Fi%2F10169305%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/izmic-ec/cabinet/672739/tmb_672739-02.jpg?_ex=128x128",
           "postage": "別",
           "total": 24.0,
           "unit_price": 118.75,
           "code": "izmic-ec:10169305",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2850
         },
         {
@@ -3104,7 +3110,7 @@
           "total": 12.0,
           "unit_price": 124.16666666666667,
           "code": "aburajin:10009518",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1244
         },
         {
@@ -3119,7 +3125,7 @@
           "total": 12.0,
           "unit_price": 129.58333333333334,
           "code": "p-tano:10638109",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1477
         },
         {
@@ -3134,7 +3140,7 @@
           "total": 12.0,
           "unit_price": 135.0,
           "code": "kurashikenkou:10220232",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1600
         },
         {
@@ -3149,7 +3155,7 @@
           "total": 12.0,
           "unit_price": 140.0,
           "code": "kurashikenkou:10165410",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1680
         },
         {
@@ -3164,11 +3170,11 @@
           "total": 12.0,
           "unit_price": 140.0,
           "code": "kurashikenkou:10165412",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 1680
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】ジャスミン 彩茶 - あやちゃ - 500ml×24本　送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK",
+          "name": "【150円OFFクーポンあり※12/11 10:59まで】ジャスミン 彩茶 - あやちゃ - 500ml×24本　送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK",
           "price": 1780,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.73,
@@ -3179,22 +3185,22 @@
           "total": 12.0,
           "unit_price": 148.33333333333334,
           "code": "lifedrinkcompany:10000034",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1780
         },
         {
-          "name": "【12/5限定！店内全品10％OFFクーポン】ほうじ茶 彩茶 - あやちゃ - ほうじ茶 500ml×24本　焙じ茶 送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK",
+          "name": "【100円OFFクーポンあり※12/11 10:59まで】ほうじ茶 彩茶 - あやちゃ - ほうじ茶 500ml×24本　焙じ茶 送料無料※一部地域除く ペットボトル ライフドリンク カンパニー LIFEDRINK",
           "price": 1780,
           "shop": "LIFEDRINKオンラインストア",
           "review_avg": 4.68,
-          "review_count": 194,
+          "review_count": 195,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.qyx0vec8.g00tkn4o.qyx0wc01/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Faya-hoji-500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000043%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14261611/houji_1204.jpg?_ex=128x128",
           "postage": "別",
           "total": 12.0,
           "unit_price": 148.33333333333334,
           "code": "lifedrinkcompany:10000043",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 1780
         },
         {
@@ -3209,7 +3215,7 @@
           "total": 12.0,
           "unit_price": 150.83333333333334,
           "code": "izmic-ec:10169304",
-          "n_seen": 8,
+          "n_seen": 9,
           "low_seen": 1810
         },
         {
@@ -3224,14 +3230,14 @@
           "total": 24.0,
           "unit_price": 151.70833333333334,
           "code": "aburajin:10009295",
-          "n_seen": 3,
+          "n_seen": 4,
           "low_seen": 3641
         }
       ],
       "fetched": 74,
       "confirmed": 56,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:22 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-rooibos-tea-bag": {
@@ -3255,14 +3261,14 @@
           "price": 890,
           "shop": "茶の家",
           "review_avg": 4.6,
-          "review_count": 474,
+          "review_count": 475,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t4g6o.qyx0vfbf.g00t4g6o.qyx0wc08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanoya2018%2Fr180b40-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanoya2018%2Fi%2F10000031%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/chanoya2018/cabinet/06656908/20260918_rui-01.jpg?_ex=128x128",
           "postage": "込み",
           "total": 108.0,
           "unit_price": 8.24074074074074,
           "code": "chanoya2018:10000031",
-          "n_seen": 14,
+          "n_seen": 15,
           "low_seen": 890
         },
         {
@@ -3270,30 +3276,15 @@
           "price": 850,
           "shop": "幸せの豆の木",
           "review_avg": 4.8,
-          "review_count": 3264,
+          "review_count": 3265,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00te78o.qyx0v0e7.g00te78o.qyx0w138/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappyprovide%2Fm010101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhappyprovide%2Fi%2F10000000%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/happyprovide/cabinet/tea/rb/rb_bn210.jpg?_ex=128x128",
           "postage": "込み",
           "total": 100.0,
           "unit_price": 8.5,
           "code": "happyprovide:10000000",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 850
-        },
-        {
-          "name": "【楽天スーパーSALE】オーガニック・ルイボスティー なごみ ティーバッグ 100包 【送料無料】 植物由来ティーバッグ 水銀検査済み 有機JAS ノンカフェイン お茶 ハーブティー ルイボス 紅茶 水出し 大容量 100個入り【SALE期間中は一人2個まで】",
-          "price": 888,
-          "shop": "アロマ ルイボスnaturalshopなごみ",
-          "review_avg": 4.7,
-          "review_count": 30627,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlomo.qyx0vf25.g00qlomo.qyx0wffd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagomisabo%2F100p_new%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagomisabo%2Fi%2F10001670%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nagomisabo/cabinet/sale_item_img/nagomi888.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 100.0,
-          "unit_price": 8.88,
-          "code": "nagomisabo:10001670",
-          "n_seen": 7,
-          "low_seen": 888
         },
         {
           "name": "10%OFF ルイボスティー ティーバッグ 2.5g×100包 ノンカフェイン の ルイボス 茶 の 大容量 パック ハーブティー 植物由来のティーバッグ ティーパック nichie ニチエー RSL 【お茶】 【ss】",
@@ -3307,7 +3298,7 @@
           "total": 100.0,
           "unit_price": 9.0,
           "code": "collagenkirei:10000381",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 900
         },
         {
@@ -3322,7 +3313,7 @@
           "total": 100.0,
           "unit_price": 9.18,
           "code": "kirara53:10000259",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 918
         },
         {
@@ -3337,7 +3328,7 @@
           "total": 100.0,
           "unit_price": 9.18,
           "code": "kirara53:10000257",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 918
         },
         {
@@ -3345,14 +3336,14 @@
           "price": 2800,
           "shop": "アロマ ルイボスnaturalshopなごみ",
           "review_avg": 4.78,
-          "review_count": 1222,
+          "review_count": 1223,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlomo.qyx0vf25.g00qlomo.qyx0wffd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagomisabo%2F100p_new3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagomisabo%2Fi%2F10001740%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nagomisabo/cabinet/sale_item_img/100p-new3_2800.jpg?_ex=128x128",
           "postage": "込み",
           "total": 300.0,
           "unit_price": 9.333333333333334,
           "code": "nagomisabo:10001740",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 2800
         },
         {
@@ -3367,7 +3358,7 @@
           "total": 1100.0,
           "unit_price": 9.345454545454546,
           "code": "collagenkirei:10001188",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 10280
         },
         {
@@ -3382,7 +3373,7 @@
           "total": 200.0,
           "unit_price": 9.5,
           "code": "nagomisabo:10001710",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 1900
         },
         {
@@ -3397,7 +3388,7 @@
           "total": 105.0,
           "unit_price": 9.523809523809524,
           "code": "rooibosfactory:10000149",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1000
         },
         {
@@ -3412,7 +3403,7 @@
           "total": 103.0,
           "unit_price": 9.70873786407767,
           "code": "herbsupple:10000033",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 1000
         },
         {
@@ -3427,7 +3418,7 @@
           "total": 300.0,
           "unit_price": 9.833333333333334,
           "code": "fukucha:10000257",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 2950
         },
         {
@@ -3435,14 +3426,14 @@
           "price": 1000,
           "shop": "TEALIFE+ ルイボス専門店",
           "review_avg": 4.8,
-          "review_count": 2940,
+          "review_count": 2941,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rtnpo.qyx0v45b.g00rtnpo.qyx0wda6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftealife-cafe%2F90576%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftealife-cafe%2Fi%2F10000004%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tealife-cafe/cabinet/rooibostea/rooibos/93491_vari02-2.jpg?_ex=128x128",
           "postage": "込み",
           "total": 101.0,
           "unit_price": 9.900990099009901,
           "code": "tealife-cafe:10000004",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -3450,14 +3441,14 @@
           "price": 1000,
           "shop": "健康茶通販×ふくちゃ楽天市場店",
           "review_avg": 4.76,
-          "review_count": 14010,
+          "review_count": 14019,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rayyo.qyx0v44f.g00rayyo.qyx0we56/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffukucha%2Fboss-mega%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffukucha%2Fi%2F10000120%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fukucha/cabinet/05778440/r100.jpg?_ex=128x128",
           "postage": "込み",
           "total": 100.0,
           "unit_price": 10.0,
           "code": "fukucha:10000120",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -3472,6 +3463,21 @@
           "total": 100.0,
           "unit_price": 10.0,
           "code": "kirara53:10000062",
+          "n_seen": 30,
+          "low_seen": 1000
+        },
+        {
+          "name": "【1000円ポッキリ】 健精美茶 健康茶 オーガニックルイボスティー ティーバッグ ティーパック ノンカフェイン 有機JAS 美容茶 美味しい 飲みやすい デトックス 人気 おすすめ 毎日 送料無料",
+          "price": 1000,
+          "shop": "ワールドコラボ 楽天市場店",
+          "review_avg": 4.82,
+          "review_count": 933,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3g3o.qyx0v0f1.g00u3g3o.qyx0wa7c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fworldcollabo%2Fwc-tea004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fworldcollabo%2Fi%2F10001047%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/worldcollabo/cabinet/biiino/item/s-image/imgrc0107611706.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 100.0,
+          "unit_price": 10.0,
+          "code": "worldcollabo:10001047",
           "n_seen": 29,
           "low_seen": 1000
         }
@@ -3479,7 +3485,7 @@
       "fetched": 89,
       "confirmed": 54,
       "excluded_outlier": 2,
-      "updated": "2026-12-05 12:23 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-coffee-beans": {
@@ -3502,15 +3508,15 @@
           "name": "【出品記念により大特価】コーヒー コーヒー豆 1kg コーヒー粉 珈琲豆 豆のまま 店長のおすすめ 中挽き 珈琲豆 珈琲 まめ お試し ブレンド 豆",
           "price": 1422,
           "shop": "天迦久珈琲 ROASTERY and BREAD",
-          "review_avg": 4.39,
-          "review_count": 94,
+          "review_avg": 4.41,
+          "review_count": 96,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00uiuxo.qyx0vfd8.g00uiuxo.qyx0w8e9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famenokakucoffee%2Fdaily-mame%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famenokakucoffee%2Fi%2F10000091%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amenokakucoffee/cabinet/daily-mame.jpg?_ex=128x128",
           "postage": "込み",
           "total": 1.0,
           "unit_price": 1422.0,
           "code": "amenokakucoffee:10000091",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1422
         },
         {
@@ -3525,7 +3531,7 @@
           "total": 1.0,
           "unit_price": 2799.0,
           "code": "sawaicoffee-tea:10002452",
-          "n_seen": 16,
+          "n_seen": 17,
           "low_seen": 2799
         },
         {
@@ -3540,7 +3546,7 @@
           "total": 1.0,
           "unit_price": 2808.0,
           "code": "cafekobo:10000918",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2808
         },
         {
@@ -3555,7 +3561,7 @@
           "total": 1.0,
           "unit_price": 3135.0,
           "code": "dripcoffee:10000033",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3135
         },
         {
@@ -3570,7 +3576,7 @@
           "total": 1.0,
           "unit_price": 3182.0,
           "code": "dripcoffee:10000063",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3182
         },
         {
@@ -3585,7 +3591,7 @@
           "total": 2.0,
           "unit_price": 3211.0,
           "code": "fujitacoffee:10000521",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6422
         },
         {
@@ -3600,7 +3606,7 @@
           "total": 1.0,
           "unit_price": 3218.0,
           "code": "onestep:10054152",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3218
         },
         {
@@ -3615,7 +3621,7 @@
           "total": 1.0,
           "unit_price": 3599.0,
           "code": "gourmetcoffee:10006798",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3599
         },
         {
@@ -3630,7 +3636,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10006670",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3645,7 +3651,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10005184",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3660,7 +3666,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10006981",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3675,7 +3681,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10006996",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3690,7 +3696,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10007312",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3705,7 +3711,7 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10007014",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3778
         },
         {
@@ -3720,14 +3726,14 @@
           "total": 1.0,
           "unit_price": 3778.0,
           "code": "gourmetcoffee:10008587",
-          "n_seen": 17,
+          "n_seen": 18,
           "low_seen": 3778
         }
       ],
       "fetched": 86,
       "confirmed": 57,
       "excluded_outlier": 1,
-      "updated": "2026-12-05 12:23 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-rice-10kg": {
@@ -3748,18 +3754,18 @@
       "default_qty": 10,
       "items": [
         {
-          "name": "【12/10～順次発送】セール 10kg お米 白米 安い 訳あり ブレンド米 送料無料 『国内産たんぼだより白米10kg』",
+          "name": "【12/15～順次発送】セール 10kg お米 白米 安い 訳あり ブレンド米 送料無料 『国内産たんぼだより白米10kg』",
           "price": 3399,
           "shop": "まんま屋",
           "review_avg": 4.37,
-          "review_count": 5281,
+          "review_count": 5283,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qemeo.qyx0v9a9.g00qemeo.qyx0wf38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanzai-rice%2Ftanbo10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanzai-rice%2Fi%2F10000437%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/anzai-rice/cabinet/02207291/03108143/r8-t10.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 339.9,
           "code": "anzai-rice:10000437",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3399
         },
         {
@@ -3774,7 +3780,22 @@
           "total": 10.0,
           "unit_price": 348.0,
           "code": "rs-takeo:10000019",
-          "n_seen": 29,
+          "n_seen": 30,
+          "low_seen": 3480
+        },
+        {
+          "name": "お米　10kg　送料無料　オリジナルブレンド米　日本の味　10kg1袋　複数原料米",
+          "price": 3480,
+          "shop": "お米・菓子の直売所あじわいの朝",
+          "review_avg": 4.58,
+          "review_count": 2297,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00skdro.qyx0vf23.g00skdro.qyx0w05e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajiwainoasa%2Fblend_10_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajiwainoasa%2Fi%2F10000028%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajiwainoasa/cabinet/item/brend_10-1.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 10.0,
+          "unit_price": 348.0,
+          "code": "ajiwainoasa:10000028",
+          "n_seen": 18,
           "low_seen": 3480
         },
         {
@@ -3782,29 +3803,29 @@
           "price": 3550,
           "shop": "うまい米ショップ",
           "review_avg": 4.57,
-          "review_count": 5206,
+          "review_count": 5211,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00skgro.qyx0v752.g00skgro.qyx0wce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-ohnoshokuryou-shop%2Fbrend-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-ohnoshokuryou-shop%2Fi%2F10000001%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-ohnoshokuryou-shop/cabinet/brend/brend-10_1r.jpg?_ex=128x128",
           "postage": "別",
           "total": 10.0,
           "unit_price": 355.0,
           "code": "auc-ohnoshokuryou-shop:10000001",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3550
         },
         {
           "name": "楽天ランキング受賞 お米 10kg 送料無料 家計応援まんぷく米 5kg×2袋 安い 米 10キロ コメ 白米",
           "price": 3580,
           "shop": "阿部ベイコク",
-          "review_avg": 4.28,
-          "review_count": 14250,
+          "review_avg": 4.29,
+          "review_count": 14251,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q08ho.qyx0va08.g00q08ho.qyx0w6aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokomeabe%2F10000076%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fokomeabe%2Fi%2F10000076%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/okomeabe/cabinet/man/man-10k-futu.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 358.0,
           "code": "okomeabe:10000076",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3580
         },
         {
@@ -3812,14 +3833,14 @@
           "price": 3880,
           "shop": "山形のお米とさくらんぼの矢萩商店",
           "review_avg": 4.63,
-          "review_count": 2835,
+          "review_count": 2836,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qcg0o.qyx0v80e.g00qcg0o.qyx0w350/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyahagishouten%2Fblend002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyahagishouten%2Fi%2F10000000%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yahagishouten/cabinet/page/flk/tokutoku10kg_n.jpg?_ex=128x128",
           "postage": "別",
           "total": 10.0,
           "unit_price": 388.0,
           "code": "yahagishouten:10000000",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 3880
         },
         {
@@ -3827,14 +3848,14 @@
           "price": 3980,
           "shop": "お米職人 肥後姫",
           "review_avg": 4.18,
-          "review_count": 7566,
+          "review_count": 7567,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00s65uo.qyx0vc76.g00s65uo.qyx0wef3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhigohime%2Fshirayuki-musen10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhigohime%2Fi%2F10000033%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/higohime/cabinet/rakuripsmn/1202-sryk10k-slsmn.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 398.0,
           "code": "higohime:10000033",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3980
         },
         {
@@ -3842,14 +3863,14 @@
           "price": 3980,
           "shop": "お米職人 肥後姫",
           "review_avg": 4.34,
-          "review_count": 2651,
+          "review_count": 2652,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00s65uo.qyx0vc76.g00s65uo.qyx0wef3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhigohime%2Fknn-musen10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhigohime%2Fi%2F10000047%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/higohime/cabinet/rakuripsmn/1202-kns10k-slsmn.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 398.0,
           "code": "higohime:10000047",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 3980
         },
         {
@@ -3857,14 +3878,14 @@
           "price": 3990,
           "shop": "お米のもりかわ楽天市場店",
           "review_avg": 4.63,
-          "review_count": 4013,
+          "review_count": 4015,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00s6afo.qyx0ve89.g00s6afo.qyx0wff4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorikawakomeya%2F10000001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorikawakomeya%2Fi%2F10000029%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/morikawakomeya/cabinet/tokuyoumai/imgrc0109396360.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 399.0,
           "code": "morikawakomeya:10000029",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3990
         },
         {
@@ -3879,7 +3900,7 @@
           "total": 10.0,
           "unit_price": 399.9,
           "code": "ginmaido:10000104",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3999
         },
         {
@@ -3894,23 +3915,8 @@
           "total": 10.0,
           "unit_price": 408.0,
           "code": "anzai-rice:10000181",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4080
-        },
-        {
-          "name": "【毎日数量限定販売】 まるひブレンド米 10kg（5kg × 2） お米 米 訳あり米 業務用 ブレンド米 毎日販売 数量限定 白米 精米 こめ 10キロ 送料無料 オリジナル米 コシヒカリ ヒノヒカリ あきたこまち お米のまるひ マルヒ マルヒ食糧 国産 飲食店 家庭用",
-          "price": 4380,
-          "shop": "お米のまるひ 楽天市場店",
-          "review_avg": 4.81,
-          "review_count": 2922,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u78fo.qyx0vd2c.g00u78fo.qyx0w9f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhi0924%2Fmaruhi-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruhi0924%2Fi%2F10000001%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/maruhi0924/cabinet/maruhi-10/5.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 10.0,
-          "unit_price": 438.0,
-          "code": "maruhi0924:10000001",
-          "n_seen": 29,
-          "low_seen": 4380
         },
         {
           "name": "楽天ランキング受賞 米 10kg 送料無料 米屋仕立て (5kg×2袋) 安くて美味しいコメ 白米 精米 お米 こめ おこめ (北海道・四国・中国・九州・沖縄は別途送料追加)",
@@ -3924,7 +3930,7 @@
           "total": 10.0,
           "unit_price": 448.0,
           "code": "okomeabe:10000022",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4180
         },
         {
@@ -3932,14 +3938,14 @@
           "price": 4680,
           "shop": "阿部ベイコク",
           "review_avg": 4.61,
-          "review_count": 1873,
+          "review_count": 1876,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q08ho.qyx0va08.g00q08ho.qyx0w6aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokomeabe%2Fyamagatabiyorih%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fokomeabe%2Fi%2F10000291%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/okomeabe/cabinet/kotubu/kotubu-10k.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 468.0,
           "code": "okomeabe:10000291",
-          "n_seen": 20,
+          "n_seen": 21,
           "low_seen": 4680
         },
         {
@@ -3954,7 +3960,7 @@
           "total": 10.0,
           "unit_price": 478.0,
           "code": "kyusyukome:10000128",
-          "n_seen": 3,
+          "n_seen": 4,
           "low_seen": 4780
         },
         {
@@ -3969,14 +3975,14 @@
           "total": 10.0,
           "unit_price": 498.0,
           "code": "kimsho:10000695",
-          "n_seen": 5,
+          "n_seen": 6,
           "low_seen": 4980
         }
       ],
       "fetched": 82,
       "confirmed": 60,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:23 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "published"
     },
     "rank-rice-30kg": {
@@ -4008,7 +4014,7 @@
           "total": 30.0,
           "unit_price": 312.6666666666667,
           "code": "ajitukami:10000055",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 9380
         },
         {
@@ -4023,22 +4029,37 @@
           "total": 30.0,
           "unit_price": 312.6666666666667,
           "code": "rs-takeo:10000132",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 9380
+        },
+        {
+          "name": "業務用　お米　30kg　送料無料　オリジナルブレンド米　日本の味　30kg1袋　複数原料米　精米済白米",
+          "price": 9480,
+          "shop": "お米・菓子の直売所あじわいの朝",
+          "review_avg": 4.61,
+          "review_count": 652,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00skdro.qyx0vf23.g00skdro.qyx0w05e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajiwainoasa%2Fblend_30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajiwainoasa%2Fi%2F10000045%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajiwainoasa/cabinet/item/brend_30-1.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 30.0,
+          "unit_price": 316.0,
+          "code": "ajiwainoasa:10000045",
+          "n_seen": 10,
+          "low_seen": 9480
         },
         {
           "name": "楽天ランキング受賞 米30kg 送料無料 家計応援まんぷく米 5kg×6袋 安い お米 30キロ コメ 白米 【別途送料加算地域あり】",
           "price": 9580,
           "shop": "阿部ベイコク",
           "review_avg": 4.37,
-          "review_count": 5302,
+          "review_count": 5305,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q08ho.qyx0va08.g00q08ho.qyx0w6aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokomeabe%2F10000082%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fokomeabe%2Fi%2F10000082%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/okomeabe/cabinet/man/man-30k-futu.jpg?_ex=128x128",
           "postage": "込み",
           "total": 30.0,
           "unit_price": 319.3333333333333,
           "code": "okomeabe:10000082",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 9580
         },
         {
@@ -4046,14 +4067,14 @@
           "price": 9650,
           "shop": "うまい米ショップ",
           "review_avg": 4.49,
-          "review_count": 550,
+          "review_count": 553,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00skgro.qyx0v752.g00skgro.qyx0wce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-ohnoshokuryou-shop%2Fbrend-30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-ohnoshokuryou-shop%2Fi%2F10000003%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-ohnoshokuryou-shop/cabinet/brend/brend-30_1r.jpg?_ex=128x128",
           "postage": "別",
           "total": 30.0,
           "unit_price": 321.6666666666667,
           "code": "auc-ohnoshokuryou-shop:10000003",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 9650
         },
         {
@@ -4068,7 +4089,7 @@
           "total": 30.0,
           "unit_price": 326.0,
           "code": "anzai-rice:10000441",
-          "n_seen": 14,
+          "n_seen": 15,
           "low_seen": 9780
         },
         {
@@ -4083,21 +4104,8 @@
           "total": 30.0,
           "unit_price": 332.6666666666667,
           "code": "yutakarice-miyagi:10000014",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 9980
-        },
-        {
-          "name": "【 新米 令和8年入 】 米 30kg 訳あり米 【 産直の米 】 5kg×6袋 お米マイスター厳選米 米 30kg 送料無料 白米 30kg 送料無料 米 30kg 無洗OK 30kg お米30キロ 国産 ライスマ 生活応援 産地直送 業務用 備蓄用 (北海道・沖縄・離島は別途送料追加)",
-          "price": 9980,
-          "shop": "ライスマイルねっとショップ",
-          "review_avg": 4.45,
-          "review_count": 459,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00srvuo.qyx0v68d.g00srvuo.qyx0w621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frice-smile%2Fsc-s2830%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frice-smile%2Fi%2F10000007%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rice-smile/cabinet/kome_okome_1/2026_sc_sale.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 30.0,
-          "unit_price": 332.6666666666667,
-          "code": "rice-smile:10000007"
         },
         {
           "name": "ふるさと応援米 30kg (精米時重量約1割減27kg) 宮城県産8割 国内産2割 送料無料 本場宮城県にて精米 ブレンド米 複数原料米 【米】【こめ コメ 精米 玄米 白米 ご飯 ごはん 産地直送 食品 お取り寄せ 美味しい 米処 】",
@@ -4111,7 +4119,7 @@
           "total": 30.0,
           "unit_price": 333.3,
           "code": "toukoku:10000558",
-          "n_seen": 4,
+          "n_seen": 5,
           "low_seen": 9999
         },
         {
@@ -4126,7 +4134,7 @@
           "total": 30.0,
           "unit_price": 333.3,
           "code": "ginmaido:10000103",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 9999
         },
         {
@@ -4141,37 +4149,22 @@
           "total": 30.0,
           "unit_price": 389.3333333333333,
           "code": "komedonya-kaneko:10000008",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 11680
-        },
-        {
-          "name": "【米 送料無料 30kg】 令和8年産　　福島県産 コシヒカリ 玄米 30kg お米　精米無料　送料無料",
-          "price": 11900,
-          "shop": "米の専門店みのりや",
-          "review_avg": 4.56,
-          "review_count": 672,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pz30o.qyx0vbd7.g00pz30o.qyx0wa66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminoriya-come%2F639674%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fminoriya-come%2Fi%2F10000025%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/minoriya-come/cabinet/02973519/shohin1020/fuku30wq.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 30.0,
-          "unit_price": 396.6666666666667,
-          "code": "minoriya-come:10000025",
-          "n_seen": 23,
-          "low_seen": 11900
         },
         {
           "name": "お徳用玄米 国内産 送料無料 30kg 米 お米 玄米 コメ こめ 玄米 30kg",
           "price": 11999,
           "shop": "会津CROPS米直販・楽天市場店",
           "review_avg": 4.55,
-          "review_count": 611,
+          "review_count": 612,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00plxio.qyx0vb84.g00plxio.qyx0w1f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F10008360%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10008360%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/r-oto16.jpg?_ex=128x128",
           "postage": "込み",
           "total": 30.0,
           "unit_price": 399.96666666666664,
           "code": "jcrops:10008360",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 11999
         },
         {
@@ -4186,7 +4179,7 @@
           "total": 30.0,
           "unit_price": 402.0,
           "code": "okabei:10000015",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 12060
         },
         {
@@ -4201,8 +4194,23 @@
           "total": 30.0,
           "unit_price": 416.0,
           "code": "okomeabe:10000024",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 11580
+        },
+        {
+          "name": "【米 送料無料 30kg】 令和8年産　　福島県産 コシヒカリ 玄米 30kg お米　精米無料　送料無料",
+          "price": 12500,
+          "shop": "米の専門店みのりや",
+          "review_avg": 4.56,
+          "review_count": 672,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pz30o.qyx0vbd7.g00pz30o.qyx0wa66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminoriya-come%2F639674%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fminoriya-come%2Fi%2F10000025%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/minoriya-come/cabinet/02973519/shohin1020/fuku30wq.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 30.0,
+          "unit_price": 416.6666666666667,
+          "code": "minoriya-come:10000025",
+          "n_seen": 24,
+          "low_seen": 11900
         },
         {
           "name": "【新米入りブレンド 入荷！】 訳あり米 8年産米使用 国内産100％【こし姫】白米30kg 5kg×6袋 コシヒカリ こしひかり 米30kg 送料無料 お米 30kg 送料無料 お米 米 コメ 米 30kg こめ おこめ kome 備蓄用 非常用",
@@ -4216,14 +4224,14 @@
           "total": 30.0,
           "unit_price": 426.0,
           "code": "higohime:10000003",
-          "n_seen": 3,
+          "n_seen": 4,
           "low_seen": 12780
         }
       ],
       "fetched": 82,
       "confirmed": 50,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-pasta-dry": {
@@ -4255,7 +4263,7 @@
           "total": 15.0,
           "unit_price": 349.3333333333333,
           "code": "kurashikenkou:10023957",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5240
         },
         {
@@ -4270,7 +4278,7 @@
           "total": 15.0,
           "unit_price": 349.3333333333333,
           "code": "s-kodawari:10000210",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5240
         },
         {
@@ -4285,7 +4293,7 @@
           "total": 15.0,
           "unit_price": 349.3333333333333,
           "code": "kurashikenkou:10199684",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5240
         },
         {
@@ -4300,7 +4308,7 @@
           "total": 15.0,
           "unit_price": 349.3333333333333,
           "code": "k-home:10071377",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5240
         },
         {
@@ -4315,7 +4323,7 @@
           "total": 15.0,
           "unit_price": 349.3333333333333,
           "code": "irisplaza-r:10107000",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5240
         },
         {
@@ -4330,7 +4338,7 @@
           "total": 15.0,
           "unit_price": 410.4,
           "code": "kaicom-pack:10025400",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6156
         },
         {
@@ -4345,7 +4353,7 @@
           "total": 5.0,
           "unit_price": 410.4,
           "code": "kaicom-pack:10025491",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2052
         },
         {
@@ -4360,7 +4368,7 @@
           "total": 5.0,
           "unit_price": 410.4,
           "code": "kaicom-pack:10025490",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2052
         },
         {
@@ -4375,7 +4383,7 @@
           "total": 15.0,
           "unit_price": 410.4,
           "code": "kaicom-pack:10025402",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6156
         },
         {
@@ -4390,7 +4398,7 @@
           "total": 5.0,
           "unit_price": 416.0,
           "code": "kurashikenkou:10018427",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2080
         },
         {
@@ -4405,7 +4413,7 @@
           "total": 5.0,
           "unit_price": 416.0,
           "code": "s-kodawari:10000198",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2080
         },
         {
@@ -4420,7 +4428,7 @@
           "total": 5.0,
           "unit_price": 416.0,
           "code": "kurashikenkou:10182458",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2080
         },
         {
@@ -4435,22 +4443,22 @@
           "total": 5.0,
           "unit_price": 476.0,
           "code": "k-home:10001994",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2380
         },
         {
           "name": "＼15%ポイントバック！12/11の09:59迄！／【並行輸入品】パスタ バリラ No.5(1.8mm) スパゲッティ 業務用(5kg) スパゲティ 大容量 5キロ Barilla スパゲッティー スパゲッティーニ ナンバー5 乾麺【iris_dl05】",
           "price": 2380,
           "shop": "アイリスオーヤマ公式 楽天市場店",
-          "review_avg": 4.77,
-          "review_count": 53,
+          "review_avg": 4.78,
+          "review_count": 54,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.qyx0v15c.g00t3zto.qyx0w797/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F9430302%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10106999%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/web08/7179797.jpg?_ex=128x128",
           "postage": "込み",
           "total": 5.0,
           "unit_price": 476.0,
           "code": "irisplaza-r:10106999",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2380
         },
         {
@@ -4465,14 +4473,14 @@
           "total": 5.0,
           "unit_price": 476.0,
           "code": "enetroom:10172671",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2380
         }
       ],
       "fetched": 16,
       "confirmed": 15,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-mixed-nuts": {
@@ -4496,15 +4504,15 @@
           "name": "セレクトミックスプラス5種ミックスナッツ 1kg (25g×40袋) 小分けミックスナッツ アーモンド ハイオレイックピーナッツ 生くるみ クランベリー 落花生 素焼き 無塩 非常食",
           "price": 1950,
           "shop": "calinuts",
-          "review_avg": 4.6,
-          "review_count": 108,
+          "review_avg": 4.61,
+          "review_count": 109,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00s4zro.qyx0v74a.g00s4zro.qyx0w1d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2Fselectplus-25g-40ea%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcalinuts%2Fi%2F10000333%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/selectplus-25g-40ea/20261124-select25g-r.jpg?_ex=128x128",
           "postage": "別",
           "total": 1.0,
           "unit_price": 1950.0,
           "code": "calinuts:10000333",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1780
         },
         {
@@ -4519,7 +4527,7 @@
           "total": 3.0,
           "unit_price": 2043.3333333333333,
           "code": "nuthyougo:10000220",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6130
         },
         {
@@ -4534,7 +4542,7 @@
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000035",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2280
         },
         {
@@ -4549,7 +4557,7 @@
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000410",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2280
         },
         {
@@ -4564,7 +4572,7 @@
           "total": 1.0,
           "unit_price": 2380.0,
           "code": "nuthyougo:10000020",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2380
         },
         {
@@ -4579,7 +4587,7 @@
           "total": 1.0,
           "unit_price": 2400.0,
           "code": "nuthyougo:10000372",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2400
         },
         {
@@ -4594,7 +4602,7 @@
           "total": 1.0,
           "unit_price": 2480.0,
           "code": "nuthyougo:10000015",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2480
         },
         {
@@ -4609,7 +4617,7 @@
           "total": 2.1,
           "unit_price": 2500.0,
           "code": "fuchigami:10000468",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5250
         },
         {
@@ -4624,7 +4632,7 @@
           "total": 2.1,
           "unit_price": 2514.285714285714,
           "code": "fuchigami:10000466",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5280
         },
         {
@@ -4639,7 +4647,7 @@
           "total": 0.7000000000000001,
           "unit_price": 2532.8571428571427,
           "code": "usagiya2001:10000001",
-          "n_seen": 15,
+          "n_seen": 16,
           "low_seen": 1773
         },
         {
@@ -4654,7 +4662,7 @@
           "total": 1.0,
           "unit_price": 2580.0,
           "code": "nuthyougo:10000432",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2580
         },
         {
@@ -4669,7 +4677,7 @@
           "total": 0.85,
           "unit_price": 2588.2352941176473,
           "code": "sucrenuts:10000074",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2200
         },
         {
@@ -4684,7 +4692,7 @@
           "total": 1.0,
           "unit_price": 2630.0,
           "code": "nuthyougo:10000019",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2630
         },
         {
@@ -4699,7 +4707,7 @@
           "total": 0.805,
           "unit_price": 2649.6894409937886,
           "code": "sake-sugita:10006868",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2133
         },
         {
@@ -4714,14 +4722,14 @@
           "total": 2.415,
           "unit_price": 2669.5652173913045,
           "code": "sake-sugita:10009665",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6447
         }
       ],
       "fetched": 51,
       "confirmed": 36,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-chicken-breast": {
@@ -4752,7 +4760,7 @@
           "total": 2.0,
           "unit_price": 544.0,
           "code": "itsumo-kitchen:10001377",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 1088
         },
         {
@@ -4767,7 +4775,7 @@
           "total": 2.0,
           "unit_price": 625.0,
           "code": "matsushima2929:10000008",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1250
         },
         {
@@ -4782,7 +4790,7 @@
           "total": 12.0,
           "unit_price": 739.1666666666666,
           "code": "auc-sschicken:10000009",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 8870
         },
         {
@@ -4797,7 +4805,7 @@
           "total": 6.0,
           "unit_price": 753.3333333333334,
           "code": "auc-sschicken:10000044",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4520
         },
         {
@@ -4812,7 +4820,7 @@
           "total": 2.0,
           "unit_price": 756.0,
           "code": "nimaibashi:10000035",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1512
         },
         {
@@ -4827,7 +4835,7 @@
           "total": 2.0,
           "unit_price": 756.0,
           "code": "kotoya5678:10000775",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1512
         },
         {
@@ -4842,7 +4850,7 @@
           "total": 2.0,
           "unit_price": 820.0,
           "code": "auc-sschicken:10000007",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1640
         },
         {
@@ -4857,7 +4865,7 @@
           "total": 2.0,
           "unit_price": 918.0,
           "code": "nikuru:10000130",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1836
         },
         {
@@ -4872,7 +4880,7 @@
           "total": 2.0,
           "unit_price": 940.0,
           "code": "yuuzen:10000628",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1880
         },
         {
@@ -4887,7 +4895,7 @@
           "total": 4.0,
           "unit_price": 1017.5,
           "code": "auc-sschicken:10000115",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4070
         },
         {
@@ -4902,7 +4910,7 @@
           "total": 4.0,
           "unit_price": 1037.5,
           "code": "tucano:10001174",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4150
         },
         {
@@ -4917,7 +4925,7 @@
           "total": 2.0,
           "unit_price": 1040.0,
           "code": "sumiyoshi:10000114",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2080
         },
         {
@@ -4932,14 +4940,14 @@
           "total": 2.0,
           "unit_price": 1310.0,
           "code": "auc-sschicken:10000111",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2620
         }
       ],
       "fetched": 14,
       "confirmed": 13,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-diaper-pants-m": {
@@ -4971,7 +4979,7 @@
           "total": 222.0,
           "unit_price": 23.33783783783784,
           "code": "unicharm:10002321",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 5181
         },
         {
@@ -4986,7 +4994,7 @@
           "total": 46.0,
           "unit_price": 36.91304347826087,
           "code": "kurashikenkou:10214923",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 1698
         },
         {
@@ -5001,7 +5009,7 @@
           "total": 46.0,
           "unit_price": 36.91304347826087,
           "code": "irisplaza-r:10148661",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1698
         },
         {
@@ -5016,7 +5024,7 @@
           "total": 156.0,
           "unit_price": 37.65384615384615,
           "code": "mamababy:10193494",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5874
         },
         {
@@ -5031,7 +5039,7 @@
           "total": 184.0,
           "unit_price": 39.56521739130435,
           "code": "kurashikenkou:10214970",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7280
         },
         {
@@ -5046,14 +5054,14 @@
           "total": 66.0,
           "unit_price": 102.72727272727273,
           "code": "kyarahouse:10133966",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5980
         }
       ],
       "fetched": 11,
       "confirmed": 7,
       "excluded_outlier": 1,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-diaper-pants-l": {
@@ -5085,7 +5093,7 @@
           "total": 186.0,
           "unit_price": 27.85483870967742,
           "code": "unicharm:10002322",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 5181
         },
         {
@@ -5100,7 +5108,7 @@
           "total": 168.0,
           "unit_price": 32.023809523809526,
           "code": "a-price:11129055",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5380
         },
         {
@@ -5115,7 +5123,7 @@
           "total": 186.0,
           "unit_price": 32.25268817204301,
           "code": "mamababy:10176129",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5999
         },
         {
@@ -5130,7 +5138,7 @@
           "total": 132.0,
           "unit_price": 44.5,
           "code": "mamababy:10193494",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 5874
         },
         {
@@ -5145,7 +5153,7 @@
           "total": 120.0,
           "unit_price": 57.56666666666667,
           "code": "unicharm:10001433",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6908
         },
         {
@@ -5160,14 +5168,14 @@
           "total": 30.0,
           "unit_price": 58.666666666666664,
           "code": "unicharm:10000785",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1760
         }
       ],
       "fetched": 16,
       "confirmed": 6,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-detergent-laundry": {
@@ -5188,21 +5196,6 @@
       "default_qty": 3,
       "items": [
         {
-          "name": "【衣料用洗濯洗剤】緑の魔女 ランドリー 5L 詰め替え 洗濯洗剤 業務用サイズ（ビッグサイズ・パイプクリーナー・ブルー色・青色・水色・洗濯洗剤・液体洗剤・環境・大容量・手肌に優しい）ミマスクリーンケア",
-          "price": 3150,
-          "shop": "デイリー通販 楽天市場店",
-          "review_avg": 4.6,
-          "review_count": 96,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvhdo.qyx0vd89.g00rvhdo.qyx0w6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaily-shop%2F10000243%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaily-shop%2Fi%2F10000243%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-shop/cabinet/30/10000243-m1.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 5.0,
-          "unit_price": 630.0,
-          "code": "daily-shop:10000243",
-          "n_seen": 26,
-          "low_seen": 3150
-        },
-        {
           "name": "【選べる個数！】緑の魔女 ランドリー 5l 業務用 洗剤 バイオ ハイテク 洗濯 衣類用 洗濯洗剤 詰め替え 5L 5000mL 5KG 液体洗剤 洗濯用 大容量 排水管掃除 子供 環境 エコ洗剤 衣類 服 作業服 ミマスクリーンケア ドイツ【D】[G0]",
           "price": 3190,
           "shop": "暮らし健康ネット館",
@@ -5214,7 +5207,7 @@
           "total": 5.0,
           "unit_price": 638.0,
           "code": "kurashikenkou:10096122",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3190
         },
         {
@@ -5229,7 +5222,7 @@
           "total": 5.0,
           "unit_price": 655.6,
           "code": "rack-kan:10079814",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3190
         },
         {
@@ -5244,7 +5237,7 @@
           "total": 15.0,
           "unit_price": 780.0,
           "code": "cheeky:10414041",
-          "n_seen": 27,
+          "n_seen": 28,
           "low_seen": 11700
         },
         {
@@ -5259,7 +5252,7 @@
           "total": 5.0,
           "unit_price": 884.0,
           "code": "cheeky:10358406",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4420
         },
         {
@@ -5274,7 +5267,7 @@
           "total": 4.8,
           "unit_price": 1028.3333333333335,
           "code": "naturelab:10005612",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4936
         },
         {
@@ -5289,7 +5282,7 @@
           "total": 4.8,
           "unit_price": 1028.3333333333335,
           "code": "naturelab:10005610",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4936
         },
         {
@@ -5304,7 +5297,7 @@
           "total": 4.8,
           "unit_price": 1028.3333333333335,
           "code": "naturelab:10005608",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4936
         },
         {
@@ -5312,14 +5305,14 @@
           "price": 6215,
           "shop": "エコストア公式ショップ",
           "review_avg": 4.71,
-          "review_count": 394,
+          "review_count": 395,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00thyco.qyx0v7b3.g00thyco.qyx0w500/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecostore%2F4589784678699%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecostore%2Fi%2F10000840%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ecostore/cabinet/item/4589784678699.jpg?_ex=128x128",
           "postage": "別",
           "total": 5.0,
           "unit_price": 1243.0,
           "code": "ecostore:10000840",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6215
         },
         {
@@ -5334,7 +5327,7 @@
           "total": 5.0,
           "unit_price": 1243.0,
           "code": "ecostore:10000826",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6215
         },
         {
@@ -5349,7 +5342,7 @@
           "total": 5.0,
           "unit_price": 1243.0,
           "code": "ecostore:10000844",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6215
         },
         {
@@ -5364,7 +5357,7 @@
           "total": 5.0,
           "unit_price": 1496.0,
           "code": "kaguzaku:10007835",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 7480
         },
         {
@@ -5379,7 +5372,7 @@
           "total": 1.0,
           "unit_price": 2100.0,
           "code": "cheeky:10396698",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 2100
         },
         {
@@ -5394,7 +5387,7 @@
           "total": 2.0,
           "unit_price": 3696.0,
           "code": "importshopaqua:10010174",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7392
         },
         {
@@ -5409,14 +5402,29 @@
           "total": 4.0,
           "unit_price": 3696.0,
           "code": "importshopaqua:10011042",
-          "n_seen": 9,
+          "n_seen": 10,
           "low_seen": 14784
+        },
+        {
+          "name": "洗濯洗剤 大人のふわっしゅ 詰め替え用 500ml おとなのふわっしゅ 単品 肌に優しい 部屋干し 安心 大容量 無添加 洗剤 洗濯 衣類洗い",
+          "price": 1848,
+          "shop": "セレクトショップ・AQUA(アクア)",
+          "review_avg": 4.93,
+          "review_count": 28,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.qyx0v60f.g00pz5qo.qyx0w509/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Ffwa-oto400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10010175%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk0/01/fwa-oto400.jpg?_ex=128x128",
+          "postage": "別",
+          "total": 0.5,
+          "unit_price": 3696.0,
+          "code": "importshopaqua:10010175",
+          "n_seen": 3,
+          "low_seen": 1848
         }
       ],
       "fetched": 52,
-      "confirmed": 16,
+      "confirmed": 15,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-detergent-dish": {
@@ -5448,22 +5456,7 @@
           "total": 5.0,
           "unit_price": 636.0,
           "code": "kurashikenkou:10096123",
-          "n_seen": 29,
-          "low_seen": 3170
-        },
-        {
-          "name": "食器用洗剤 業務用 詰め替え 緑の魔女 キッチン 5L 洗剤 食器用 食器洗剤 無香料 香料 着色料 不使用 無添加 台所用洗剤 食器 調理器具 野菜 果物 キッチン ミマスクリーンケア 緑の魔女キッチン 5リットル 5000ml * ［2612SS］",
-          "price": 3180,
-          "shop": "快適空間のお手伝い B&C",
-          "review_avg": 4.67,
-          "review_count": 48,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qr6eo.qyx0v8d2.g00qr6eo.qyx0w595/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbandc%2F9847345%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbandc%2Fi%2F10183630%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bandc/cabinet/1128/9847345.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 5.0,
-          "unit_price": 636.0,
-          "code": "bandc:10183630",
-          "n_seen": 16,
+          "n_seen": 30,
           "low_seen": 3170
         },
         {
@@ -5478,7 +5471,7 @@
           "total": 7.75,
           "unit_price": 643.6129032258065,
           "code": "rakuten24:11164781",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4988
         },
         {
@@ -5493,7 +5486,7 @@
           "total": 4.0,
           "unit_price": 702.5,
           "code": "kurashikenkou:10221021",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 2810
         },
         {
@@ -5508,7 +5501,7 @@
           "total": 2.5,
           "unit_price": 742.8,
           "code": "rakuten24:11227250",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1857
         },
         {
@@ -5523,7 +5516,7 @@
           "total": 10.0,
           "unit_price": 798.0,
           "code": "oganic:10000132",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7980
         },
         {
@@ -5538,7 +5531,7 @@
           "total": 4.6000000000000005,
           "unit_price": 989.1304347826086,
           "code": "uyeki:10000474",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 4550
         },
         {
@@ -5553,7 +5546,7 @@
           "total": 2.1,
           "unit_price": 1010.952380952381,
           "code": "shabon:10000084",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2123
         },
         {
@@ -5568,7 +5561,7 @@
           "total": 2.1,
           "unit_price": 1010.952380952381,
           "code": "shabon:10000243",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 2123
         },
         {
@@ -5583,7 +5576,7 @@
           "total": 4.0,
           "unit_price": 1245.25,
           "code": "irisplaza-r:10159343",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 4981
         },
         {
@@ -5598,7 +5591,7 @@
           "total": 1.0,
           "unit_price": 1349.0,
           "code": "yamatoya-d:10007550",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1339
         },
         {
@@ -5613,7 +5606,7 @@
           "total": 1.0,
           "unit_price": 2998.0,
           "code": "akinai-r:10000987",
-          "n_seen": 27,
+          "n_seen": 28,
           "low_seen": 2998
         },
         {
@@ -5628,14 +5621,14 @@
           "total": 1.0,
           "unit_price": 2998.0,
           "code": "akinai-r:10000406",
-          "n_seen": 13,
+          "n_seen": 14,
           "low_seen": 2998
         }
       ],
       "fetched": 89,
-      "confirmed": 13,
+      "confirmed": 12,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-trash-bag-45l": {
@@ -5667,7 +5660,7 @@
           "total": 1000.0,
           "unit_price": 7.656,
           "code": "p-tano:10276544",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7656
         },
         {
@@ -5682,7 +5675,7 @@
           "total": 800.0,
           "unit_price": 7.7,
           "code": "poly-life:10000045",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6160
         },
         {
@@ -5697,7 +5690,7 @@
           "total": 800.0,
           "unit_price": 9.2375,
           "code": "syufunomikata:10001291",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 7390
         },
         {
@@ -5712,7 +5705,7 @@
           "total": 200.0,
           "unit_price": 10.1,
           "code": "poly-stadium:10001012",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2020
         },
         {
@@ -5727,7 +5720,7 @@
           "total": 200.0,
           "unit_price": 10.3,
           "code": "poly-stadium:10004144",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2060
         },
         {
@@ -5742,7 +5735,7 @@
           "total": 200.0,
           "unit_price": 11.0,
           "code": "poly-life:10000053",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2200
         },
         {
@@ -5757,7 +5750,7 @@
           "total": 100.0,
           "unit_price": 11.37,
           "code": "cocodecow:10059856",
-          "n_seen": 10,
+          "n_seen": 11,
           "low_seen": 1137
         },
         {
@@ -5772,7 +5765,7 @@
           "total": 100.0,
           "unit_price": 14.72,
           "code": "cocodecow:10002179",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1472
         },
         {
@@ -5787,7 +5780,7 @@
           "total": 100.0,
           "unit_price": 19.8,
           "code": "cocodecow:10002176",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1980
         },
         {
@@ -5802,7 +5795,7 @@
           "total": 100.0,
           "unit_price": 21.03,
           "code": "p-tano:10061351",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2103
         },
         {
@@ -5817,7 +5810,7 @@
           "total": 100.0,
           "unit_price": 22.0,
           "code": "poly-stadium:10000762",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2200
         },
         {
@@ -5832,7 +5825,7 @@
           "total": 100.0,
           "unit_price": 22.44,
           "code": "logi-mart:10003362",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2244
         },
         {
@@ -5847,7 +5840,7 @@
           "total": 100.0,
           "unit_price": 23.0,
           "code": "poly-stadium:10000748",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2300
         },
         {
@@ -5862,7 +5855,7 @@
           "total": 100.0,
           "unit_price": 23.5,
           "code": "office-com:10070933",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 2350
         },
         {
@@ -5877,14 +5870,14 @@
           "total": 100.0,
           "unit_price": 37.4,
           "code": "ricoro:10027491",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 3740
         }
       ],
       "fetched": 19,
       "confirmed": 15,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:25 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-battery-aa": {
@@ -5915,7 +5908,7 @@
           "total": 20.0,
           "unit_price": 55.0,
           "code": "superdeal:10004026",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1100
         },
         {
@@ -5930,7 +5923,7 @@
           "total": 20.0,
           "unit_price": 64.95,
           "code": "oobikiyaking:10052925",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1299
         },
         {
@@ -5945,7 +5938,7 @@
           "total": 20.0,
           "unit_price": 77.25,
           "code": "jism:10849241",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1545
         },
         {
@@ -5960,7 +5953,7 @@
           "total": 20.0,
           "unit_price": 92.0,
           "code": "yamada-denki:10140570",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1840
         },
         {
@@ -5975,7 +5968,7 @@
           "total": 20.0,
           "unit_price": 98.2,
           "code": "thinkrich:10001116",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1964
         },
         {
@@ -5990,7 +5983,7 @@
           "total": 20.0,
           "unit_price": 98.25,
           "code": "payoff:10017603",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1965
         },
         {
@@ -6005,7 +5998,7 @@
           "total": 20.0,
           "unit_price": 101.1,
           "code": "jism:11652793",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1982
         },
         {
@@ -6020,7 +6013,7 @@
           "total": 20.0,
           "unit_price": 102.85,
           "code": "jism:11020886",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2057
         },
         {
@@ -6035,7 +6028,7 @@
           "total": 20.0,
           "unit_price": 103.85,
           "code": "thinkrich:10006183",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2077
         },
         {
@@ -6050,7 +6043,7 @@
           "total": 20.0,
           "unit_price": 114.5,
           "code": "superdeal:10001442",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2290
         },
         {
@@ -6065,7 +6058,7 @@
           "total": 20.0,
           "unit_price": 125.5,
           "code": "biccamera:10047996",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2510
         },
         {
@@ -6080,14 +6073,14 @@
           "total": 20.0,
           "unit_price": 132.0,
           "code": "biccamera:11558076",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2640
         }
       ],
       "fetched": 28,
       "confirmed": 12,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:25 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     },
     "rank-mask-nonwoven": {
@@ -6119,7 +6112,7 @@
           "total": 100.0,
           "unit_price": 10.0,
           "code": "rennkou-syouji:10017124",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -6134,7 +6127,7 @@
           "total": 100.0,
           "unit_price": 10.0,
           "code": "rennkou-syouji:10017674",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -6149,7 +6142,7 @@
           "total": 100.0,
           "unit_price": 11.0,
           "code": "trinity-cosme:10000104",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1100
         },
         {
@@ -6164,7 +6157,7 @@
           "total": 100.0,
           "unit_price": 11.0,
           "code": "trinity-cosme:10000105",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1100
         },
         {
@@ -6179,7 +6172,7 @@
           "total": 100.0,
           "unit_price": 15.84,
           "code": "dinom-upsw:10000329",
-          "n_seen": 27,
+          "n_seen": 28,
           "low_seen": 1584
         },
         {
@@ -6194,7 +6187,7 @@
           "total": 100.0,
           "unit_price": 16.28,
           "code": "dinom-upsw:10000217",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1540
         },
         {
@@ -6209,7 +6202,7 @@
           "total": 100.0,
           "unit_price": 16.94,
           "code": "dinom-upsw:10000205",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1694
         },
         {
@@ -6224,7 +6217,7 @@
           "total": 100.0,
           "unit_price": 18.9,
           "code": "shinko9868:10000185",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1890
         },
         {
@@ -6239,7 +6232,7 @@
           "total": 100.0,
           "unit_price": 19.9,
           "code": "shinko9868:10000247",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1890
         },
         {
@@ -6254,7 +6247,7 @@
           "total": 100.0,
           "unit_price": 19.9,
           "code": "shinko9868:10000244",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1890
         },
         {
@@ -6269,7 +6262,7 @@
           "total": 100.0,
           "unit_price": 26.8,
           "code": "topvalue:10000068",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2680
         },
         {
@@ -6284,7 +6277,7 @@
           "total": 100.0,
           "unit_price": 26.8,
           "code": "topvalue:10000181",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2680
         },
         {
@@ -6299,7 +6292,7 @@
           "total": 100.0,
           "unit_price": 27.4,
           "code": "ohohomaskshop:10000055",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2740
         },
         {
@@ -6314,7 +6307,7 @@
           "total": 100.0,
           "unit_price": 27.99,
           "code": "topvalue:10000075",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 2799
         },
         {
@@ -6329,14 +6322,14 @@
           "total": 100.0,
           "unit_price": 29.8,
           "code": "isoda:10000079",
-          "n_seen": 9,
+          "n_seen": 10,
           "low_seen": 2980
         }
       ],
       "fetched": 24,
       "confirmed": 19,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:25 JST",
+      "updated": "2026-12-06 12:02 JST",
       "status": "pending"
     },
     "rank-dog-food": {
@@ -6361,14 +6354,14 @@
           "price": 6980,
           "shop": "INUMESHI",
           "review_avg": 4.52,
-          "review_count": 2688,
+          "review_count": 2689,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlkco.qyx0v670.g00qlkco.qyx0wfc4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnet-ryohin%2Finu-011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnet-ryohin%2Fi%2F10285595%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/net-ryohin/img/item-img/INU/INU-001.jpg?_ex=128x128",
           "postage": "込み",
           "total": 15.0,
           "unit_price": 465.3333333333333,
           "code": "net-ryohin:10285595",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6980
         },
         {
@@ -6383,7 +6376,7 @@
           "total": 15.0,
           "unit_price": 616.5333333333333,
           "code": "akinai-r:10001129",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 9248
         },
         {
@@ -6398,11 +6391,11 @@
           "total": 15.0,
           "unit_price": 732.0,
           "code": "net-ryohin:10000542",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 10980
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ユーカヌバ ラージ アダルト 13.5kg / ドッグフード ドライフード 成犬用 大型犬",
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ユーカヌバ ラージ アダルト 13.5kg / ドッグフード ドライフード 成犬用 大型犬",
           "price": 10245,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.82,
@@ -6413,7 +6406,7 @@
           "total": 13.5,
           "unit_price": 758.8888888888889,
           "code": "1096dog:10100952",
-          "n_seen": 23,
+          "n_seen": 24,
           "low_seen": 10245
         },
         {
@@ -6421,14 +6414,14 @@
           "price": 13980,
           "shop": "INUMESHI",
           "review_avg": 4.72,
-          "review_count": 1043,
+          "review_count": 1045,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlkco.qyx0v670.g00qlkco.qyx0wfc4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnet-ryohin%2Fpb-005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnet-ryohin%2Fi%2F10294905%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/net-ryohin/img/item-img/PB/PB-005.jpg?_ex=128x128",
           "postage": "込み",
           "total": 15.0,
           "unit_price": 932.0,
           "code": "net-ryohin:10294905",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 13980
         },
         {
@@ -6443,7 +6436,7 @@
           "total": 15.0,
           "unit_price": 932.0,
           "code": "net-ryohin:10294873",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 13980
         },
         {
@@ -6458,7 +6451,7 @@
           "total": 15.0,
           "unit_price": 932.0,
           "code": "net-ryohin:10294867",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 13980
         },
         {
@@ -6473,7 +6466,7 @@
           "total": 15.0,
           "unit_price": 932.0,
           "code": "net-ryohin:10294874",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 13980
         },
         {
@@ -6488,11 +6481,11 @@
           "total": 15.0,
           "unit_price": 932.0,
           "code": "net-ryohin:10294870",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 13980
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン マキシ アダルト 15kg / 大型犬（成犬時体重26〜44kg）成犬用（生後15ヵ月齢以上） / SHN 犬 ドライフード ジッパー有り",
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン マキシ アダルト 15kg / 大型犬（成犬時体重26〜44kg）成犬用（生後15ヵ月齢以上） / SHN 犬 ドライフード ジッパー有り",
           "price": 14753,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.78,
@@ -6503,7 +6496,7 @@
           "total": 15.0,
           "unit_price": 983.5333333333333,
           "code": "1096dog:10003636",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 14753
         },
         {
@@ -6518,7 +6511,7 @@
           "total": 15.0,
           "unit_price": 986.6666666666666,
           "code": "familypet:10001142",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 14800
         },
         {
@@ -6533,7 +6526,7 @@
           "total": 5.0,
           "unit_price": 1010.0,
           "code": "pemos:10003119",
-          "n_seen": 15,
+          "n_seen": 16,
           "low_seen": 5050
         },
         {
@@ -6548,7 +6541,7 @@
           "total": 5.0,
           "unit_price": 1010.0,
           "code": "sweet-pet:10002978",
-          "n_seen": 5,
+          "n_seen": 6,
           "low_seen": 5050
         },
         {
@@ -6563,7 +6556,7 @@
           "total": 20.0,
           "unit_price": 1056.0,
           "code": "pluxe1:10000004",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 21120
         },
         {
@@ -6578,14 +6571,14 @@
           "total": 10.0,
           "unit_price": 1100.0,
           "code": "familypet:10001134",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 11000
         }
       ],
       "fetched": 86,
       "confirmed": 77,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:25 JST",
+      "updated": "2026-12-06 12:02 JST",
       "status": "pending"
     },
     "rank-cat-food": {
@@ -6617,7 +6610,7 @@
           "total": 4.0,
           "unit_price": 1001.75,
           "code": "cat-land:10074482",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 4007
         },
         {
@@ -6632,7 +6625,7 @@
           "total": 4.0,
           "unit_price": 1001.75,
           "code": "cat-land:10074484",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 4007
         },
         {
@@ -6647,21 +6640,8 @@
           "total": 2.0,
           "unit_price": 1307.0,
           "code": "rakuten24:11106726",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 2614
-        },
-        {
-          "name": "ピュリナワンキャット 美味を求める成猫用1歳以上チキン(2kg(500g*4袋))【ピュリナワン(PURINA ONE)】",
-          "price": 2614,
-          "shop": "楽天24",
-          "review_avg": 4.59,
-          "review_count": 29,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.qyx0v1ee.g00r136o.qyx0w443/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4902201214360%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11106725%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/360/4902201214360.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 2.0,
-          "unit_price": 1307.0,
-          "code": "rakuten24:11106725"
         },
         {
           "name": "AIM30 室内避妊・去勢後成猫用 健康な尿路・毛玉ケア チキン(1.2kg)【AIM30(エーアイエムサーティ)】",
@@ -6675,22 +6655,22 @@
           "total": 1.2,
           "unit_price": 1399.1666666666667,
           "code": "nyanzaq:10169790",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1679
         },
         {
-          "name": "まとめ買いがお得【5個】【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン インドア 2kg / 室内で生活する成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
+          "name": "まとめ買いがお得【5個】【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン インドア 2kg / 室内で生活する成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
           "price": 15801,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.89,
           "review_count": 35,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fst-w-105170-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10034988%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/st-w-105170-00-00.jpg?_ex=128x128",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/st-w-105170-00-00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 10.0,
           "unit_price": 1580.1,
           "code": "1096dog:10034988",
-          "n_seen": 27,
+          "n_seen": 28,
           "low_seen": 15801
         },
         {
@@ -6705,7 +6685,7 @@
           "total": 12.0,
           "unit_price": 1652.1666666666667,
           "code": "cat-land:10027333",
-          "n_seen": 24,
+          "n_seen": 25,
           "low_seen": 19826
         },
         {
@@ -6720,70 +6700,57 @@
           "total": 4.0,
           "unit_price": 1708.0,
           "code": "sweet-pet:10004548",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 6832
         },
         {
-          "name": "まとめ買いがお得【5個】【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン メインクーン 成猫用 2kg / メインクーン 成猫用（生後15ヵ月齢から12歳まで） / FBN 猫 ドライフード ジッパー有り",
-          "price": 17529,
-          "shop": "モコペットチャリティストア",
-          "review_avg": 4.76,
-          "review_count": 29,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fst-w-105173-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10034993%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/st-w-105173-00-00.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 10.0,
-          "unit_price": 1752.9,
-          "code": "1096dog:10034993"
-        },
-        {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン インドア 2kg / 室内で生活する成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
-          "price": 3589,
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン インドア 2kg / 室内で生活する成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
+          "price": 3587,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.58,
           "review_count": 300,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105170-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013208%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-105170-00-00.jpg?_ex=128x128",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-105170-00-00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1794.5,
+          "unit_price": 1793.5,
           "code": "1096dog:10013208",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 3564
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン インドア ロングヘアー 2kg / 室内で生活する長毛の成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
-          "price": 3589,
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン インドア ロングヘアー 2kg / 室内で生活する長毛の成猫用（生後12ヵ月齢から7歳まで） / FHN 猫 ドライフード ジッパー有り",
+          "price": 3587,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.75,
           "review_count": 60,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-120490-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10025858%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-120490-00-00.jpg?_ex=128x128",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-120490-00-00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1794.5,
+          "unit_price": 1793.5,
           "code": "1096dog:10025858",
-          "n_seen": 24,
-          "low_seen": 3589
+          "n_seen": 25,
+          "low_seen": 3587
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン セイバー エクシジェント 2kg / 味わい・食感で食欲を刺激 食事にこだわりがある成猫用（生後12ヵ月齢から12歳まで） / FHN 猫 ドライフード ジッパー有り",
-          "price": 3600,
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン セイバー エクシジェント 2kg / 味わい・食感で食欲を刺激 食事にこだわりがある成猫用（生後12ヵ月齢から12歳まで） / FHN 猫 ドライフード ジッパー有り",
+          "price": 3598,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.74,
           "review_count": 167,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105182-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013220%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-105182-00-00.jpg?_ex=128x128",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-105182-00-00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1800.0,
+          "unit_price": 1799.0,
           "code": "1096dog:10013220",
-          "n_seen": 19,
+          "n_seen": 20,
           "low_seen": 3587
         },
         {
           "name": "【賞味期限:2028/2/1】[ 正規品 送料無料 ] ロイヤルカナン セイバーエクシジェント 2kg [ ROYAL CANIN ロイヤルかなん フィーライン ヘルス ニュートリション 味わい・食感で食欲を刺激 食事にこだわりがある成猫用 猫 猫用 ]",
-          "price": 3600,
+          "price": 3598,
           "shop": "豊富な品揃えペット用品店ぺネット",
           "review_avg": 4.69,
           "review_count": 45,
@@ -6791,44 +6758,76 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-penet/cabinet/royalcanin/f11170.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1800.0,
+          "unit_price": 1799.0,
           "code": "dog-penet:10005484",
-          "n_seen": 20,
+          "n_seen": 21,
           "low_seen": 3587
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン センシブル 2kg / 食が細くやせ気味な成猫用 健康なおなかのコンディションを保ちたい猫に （生後12ヵ月齢から12歳まで） / FHN 猫 ドライフード ジッパー有り",
-          "price": 3623,
+          "name": "【ポイント最大68.5倍｜LINE追加で500円OFF】ロイヤルカナン センシブル 2kg / 食が細くやせ気味な成猫用 健康なおなかのコンディションを保ちたい猫に （生後12ヵ月齢から12歳まで） / FHN 猫 ドライフード ジッパー有り",
+          "price": 3621,
           "shop": "モコペットチャリティストア",
           "review_avg": 4.68,
           "review_count": 131,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105167-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013205%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-105167-00-00.jpg?_ex=128x128",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-105167-00-00.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1811.5,
+          "unit_price": 1810.5,
           "code": "1096dog:10013205",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 3597
         },
         {
-          "name": "【12/5限定！抽選で最大100%P還元※要エントリー｜ポイント最大69.5倍】ロイヤルカナン アロマ エクシジェント 2kg / アロマ・香りで食欲を刺激 食事にこだわりがある成猫用（生後12ヵ月齢から12歳まで） / FHN 猫 ドライフード ジッパー有り",
-          "price": 3629,
-          "shop": "モコペットチャリティストア",
-          "review_avg": 4.43,
-          "review_count": 30,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.qyx0v91c.g00qufso.qyx0w63d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-122164-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10032036%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-122164-00-00.jpg?_ex=128x128",
+          "name": "【賞味期限:2028/1/19】[ 正規品 送料無料 ] ロイヤルカナン センシブル 2kg [ ROYAL CANIN ロイヤルかなん FHN フィーライン ヘルス ニュートリション 食が細くやせ気味の成猫用 健康なおなかのコンディションを保ちたい猫に ]",
+          "price": 3621,
+          "shop": "豊富な品揃えペット用品店ぺネット",
+          "review_avg": 4.8,
+          "review_count": 56,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qkpho.qyx0v660.g00qkpho.qyx0wfc4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-penet%2Ff11134%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-penet%2Fi%2F10003546%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-penet/cabinet/royalcanin/f11134-2.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.0,
-          "unit_price": 1814.5,
-          "code": "1096dog:10032036"
+          "unit_price": 1810.5,
+          "code": "dog-penet:10003546",
+          "n_seen": 21,
+          "low_seen": 3597
+        },
+        {
+          "name": "◆先着限定299円OFFクーポン◆ロイヤルカナン FHN インドア 室内で生活する成猫用 2kg (52905077) ※お一人様5個まで [猫 キャット ドライフード]【送料無料】北海道・沖縄・離島は除く",
+          "price": 3630,
+          "shop": "ペットファミリー",
+          "review_avg": 4.84,
+          "review_count": 80,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00re8po.qyx0va55.g00re8po.qyx0wb08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffamilypet%2F52905077%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffamilypet%2Fi%2F10001222%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/familypet/cabinet/asd/item/royalcanin/3182550704625.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 2.0,
+          "unit_price": 1815.0,
+          "code": "familypet:10001222",
+          "n_seen": 8,
+          "low_seen": 3630
+        },
+        {
+          "name": "◆先着限定299円OFFクーポン◆ロイヤルカナン FHN センシブル 食が細くやせ気味の成猫用 2kg (52905085) ※お一人様5個まで [猫 キャット ドライフード]【送料無料】北海道・沖縄・離島は除く",
+          "price": 3630,
+          "shop": "ペットファミリー",
+          "review_avg": 4.8,
+          "review_count": 50,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00re8po.qyx0va55.g00re8po.qyx0wb08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffamilypet%2F52905085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffamilypet%2Fi%2F10001230%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/familypet/cabinet/asd/item/royalcanin/52905085.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 2.0,
+          "unit_price": 1815.0,
+          "code": "familypet:10001230",
+          "n_seen": 3,
+          "low_seen": 3630
         }
       ],
       "fetched": 90,
-      "confirmed": 84,
+      "confirmed": 85,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:25 JST",
+      "updated": "2026-12-06 12:02 JST",
       "status": "pending"
     },
     "rank-black-tea-bag": {
@@ -6859,7 +6858,7 @@
           "total": 100.0,
           "unit_price": 15.9,
           "code": "tealife-cafe:10000022",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1590
         },
         {
@@ -6867,14 +6866,14 @@
           "price": 1000,
           "shop": "ハンファダイレクト楽天市場店",
           "review_avg": 4.51,
-          "review_count": 5720,
+          "review_count": 5722,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qjlso.qyx0v2f7.g00qjlso.qyx0w8e3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanwha%2Fcf-h-tea-2set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanwha%2Fi%2F10001756%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanwha/cabinet/09813689/imgrc0149396897.jpg?_ex=128x128",
           "postage": "込み",
           "total": 50.0,
           "unit_price": 20.0,
           "code": "hanwha:10001756",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
         },
         {
@@ -6889,23 +6888,8 @@
           "total": 50.0,
           "unit_price": 20.0,
           "code": "kaisenshop:10015437",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1000
-        },
-        {
-          "name": "【本日5のつく日×楽天スーパーSALE開催中！】 和紅茶 ティーバッグ ゴクゴクすっきり 100個入 水出し紅茶 紅茶 国産 ポット用 ホット アイスティー 水出し 静岡茶 牧之原茶 ティーパック お茶 ギフト 送料無料 パック",
-          "price": 2128,
-          "shop": "みずたま農園製茶場",
-          "review_avg": 4.62,
-          "review_count": 421,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tt6ko.qyx0v4ee.g00tt6ko.qyx0w7ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizutama-teafarm%2F1413%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmizutama-teafarm%2Fi%2F10000039%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mizutama-teafarm/cabinet/tea/black/gokuwa-tb/1413-01-03.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 100.0,
-          "unit_price": 21.28,
-          "code": "mizutama-teafarm:10000039",
-          "n_seen": 24,
-          "low_seen": 2128
         },
         {
           "name": "お茶 ティーパック 紅茶 静岡茶 日本茶 がぶがぶ飲める静岡紅茶 2g×50包 メール便配送 送料無料 茶葉 がぶ飲み 大容量 お徳用 お買い得 ティーバック ティーバッグ パック 発酵茶 和紅茶 ギフト お茶葉 国産 健康茶 静岡県",
@@ -6919,7 +6903,7 @@
           "total": 50.0,
           "unit_price": 21.6,
           "code": "arahata:10001288",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1080
         },
         {
@@ -6934,7 +6918,7 @@
           "total": 66.0,
           "unit_price": 25.0,
           "code": "suisya:10000052",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1650
         },
         {
@@ -6949,7 +6933,7 @@
           "total": 60.0,
           "unit_price": 31.0,
           "code": "suisya:10001458",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1860
         },
         {
@@ -6964,7 +6948,7 @@
           "total": 75.0,
           "unit_price": 32.53333333333333,
           "code": "all-gourmet:10000171",
-          "n_seen": 26,
+          "n_seen": 27,
           "low_seen": 2440
         },
         {
@@ -6979,7 +6963,7 @@
           "total": 125.0,
           "unit_price": 37.584,
           "code": "pricept:10000874",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 4698
         },
         {
@@ -6994,7 +6978,7 @@
           "total": 50.0,
           "unit_price": 43.2,
           "code": "torisetsu:10000003",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2160
         },
         {
@@ -7009,23 +6993,8 @@
           "total": 25.0,
           "unit_price": 43.2,
           "code": "nenrin:10000745",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 1080
-        },
-        {
-          "name": "【本日5のつく日×楽天スーパーSALE開催中！】 カフェインレス お茶 ギフト 和紅茶 4g×32個 和紅茶 【ギフト対応可】 紅茶 国産 紅茶ティーバッグ ティーパック 静岡県産 パック ティーバック 水出し OK 冷茶 ホット",
-          "price": 1404,
-          "shop": "みずたま農園製茶場",
-          "review_avg": 4.71,
-          "review_count": 228,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tt6ko.qyx0v4ee.g00tt6ko.qyx0w7ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizutama-teafarm%2F1515%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmizutama-teafarm%2Fi%2F10000570%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mizutama-teafarm/cabinet/tea/black/cafeineless-wakoucha/1515-01-02.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 32.0,
-          "unit_price": 43.875,
-          "code": "mizutama-teafarm:10000570",
-          "n_seen": 19,
-          "low_seen": 1404
         },
         {
           "name": "はちみつ紅茶 個包装 2g x 12包 x 2箱 蜂蜜紅茶 紅茶 ギフト プレゼント 手土産 にも最適。ティーバッグ 上品な蜂蜜の甘み。TEARTH（ティーアース）は高級茶葉ブランドです。メール便なので不在でも大丈夫！",
@@ -7039,23 +7008,8 @@
           "total": 24.0,
           "unit_price": 49.5,
           "code": "torisetsu:10000012",
-          "n_seen": 25,
+          "n_seen": 26,
           "low_seen": 1188
-        },
-        {
-          "name": "【本日5のつく日×楽天スーパーSALE開催中！】 ノンカフェイン 和紅茶 4g×32個 和紅茶 ティーバッグ 紅茶 ノンカフェイン紅茶 国産 水出し紅茶 紅茶ティーバッグ ティーパック お茶 静岡県産 パック ティーバック 水出し OK 冷茶 ホット",
-          "price": 1620,
-          "shop": "みずたま農園製茶場",
-          "review_avg": 4.65,
-          "review_count": 139,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tt6ko.qyx0v4ee.g00tt6ko.qyx0w7ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizutama-teafarm%2F1516%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmizutama-teafarm%2Fi%2F10000579%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mizutama-teafarm/cabinet/tea/black/noncaffeine-wakoucha/1516-01-03.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 32.0,
-          "unit_price": 50.625,
-          "code": "mizutama-teafarm:10000579",
-          "n_seen": 9,
-          "low_seen": 1620
         },
         {
           "name": "10%OFFセール！和紅茶 ティーパック 5g×30P 国産紅茶 鹿児島 ティーバッグ お茶 ティーパック 業務用 水出し 水だし紅茶 冷茶 急須用 茶 メール便 送料無料 業務用 お徳用",
@@ -7069,14 +7023,59 @@
           "total": 30.0,
           "unit_price": 52.2,
           "code": "tateishien:10000768",
-          "n_seen": 10,
+          "n_seen": 11,
           "low_seen": 1566
+        },
+        {
+          "name": "ホットティーに！GRANJA SanFrancisco『はちみつ紅茶（20袋入）』紅茶 ティーバッグ はちみつ ハチミツ 蜂蜜 アイスティー ホットティー お土産 手土産 ギフト スペイン直輸入 ご褒美 リラックス プレゼント 内祝 輸入食品 個包装 スペイン直輸入",
+          "price": 1080,
+          "shop": "グランジャポン 楽天市場店",
+          "review_avg": 4.57,
+          "review_count": 383,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ruslo.qyx0v143.g00ruslo.qyx0wae5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgranjapon%2Fte_01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgranjapon%2Fi%2F10000001%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/granjapon/cabinet/honeytea/tea_tx1.jpg?_ex=128x128",
+          "postage": "別",
+          "total": 20.0,
+          "unit_price": 54.0,
+          "code": "granjapon:10000001",
+          "n_seen": 29,
+          "low_seen": 1080
+        },
+        {
+          "name": "スーパーSALEでポイント10倍!! 【1000円ポッキリ】【今話題の国内産！】話題の和紅茶セット 3種のフルーツ和紅茶ティーバッグ 紅茶 和紅茶 ティーバッグ 小分け おしゃれ かわいい プレゼント ギフト 贈り物 誕生日 美味しい 詰め合わせ 贈答 りんご 桃 ぶどう",
+          "price": 1000,
+          "shop": "お茶・抹茶の宇治田原製茶場",
+          "review_avg": 4.59,
+          "review_count": 323,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ritno.qyx0v793.g00ritno.qyx0w4c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fujitawara-seichajyo%2F27275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fujitawara-seichajyo%2Fi%2F10000221%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ujitawara-seichajyo/cabinet/shohin01/07801602/imgrc0123588073.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 18.0,
+          "unit_price": 55.55555555555556,
+          "code": "ujitawara-seichajyo:10000221",
+          "n_seen": 15,
+          "low_seen": 1000
+        },
+        {
+          "name": "デカフェ 紅茶 ノンカフェイン ハーブティー お試しセット 24包(12種x各2包) ティーバッグ アソート アーマッドティー 送料無料 メール便 yp2",
+          "price": 1390,
+          "shop": "いきいきショップ【ねんりん】",
+          "review_avg": 4.61,
+          "review_count": 456,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2nmo.qyx0v33a.g00s2nmo.qyx0wfb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnenrin%2Fdecafe-noncafe-tea-msm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnenrin%2Fi%2F10000621%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nenrin/cabinet/item/tb001/decafe24p_1r.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 24.0,
+          "unit_price": 57.916666666666664,
+          "code": "nenrin:10000621",
+          "n_seen": 7,
+          "low_seen": 1390
         }
       ],
       "fetched": 58,
-      "confirmed": 34,
+      "confirmed": 30,
       "excluded_outlier": 5,
-      "updated": "2026-12-05 12:23 JST",
+      "updated": "2026-12-06 12:00 JST",
       "status": "pending"
     },
     "rank-flour-soft": {
@@ -7108,7 +7107,7 @@
           "total": 1.0,
           "unit_price": 324.0,
           "code": "owari:10000332",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 324
         },
         {
@@ -7123,7 +7122,7 @@
           "total": 1.0,
           "unit_price": 350.0,
           "code": "kago-cyoku:10000260",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 298
         },
         {
@@ -7138,7 +7137,7 @@
           "total": 1.0,
           "unit_price": 494.0,
           "code": "profoods:10000496",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 494
         },
         {
@@ -7153,7 +7152,7 @@
           "total": 1.0,
           "unit_price": 505.0,
           "code": "marusanpantry:10004509",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 505
         },
         {
@@ -7168,7 +7167,7 @@
           "total": 1.0,
           "unit_price": 505.0,
           "code": "marusanpantry:10000009",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 505
         },
         {
@@ -7183,7 +7182,7 @@
           "total": 1.0,
           "unit_price": 530.0,
           "code": "kikuya:10000005",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 530
         },
         {
@@ -7198,7 +7197,7 @@
           "total": 1.0,
           "unit_price": 541.0,
           "code": "marusanpantry:10000010",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 541
         },
         {
@@ -7213,7 +7212,7 @@
           "total": 1.0,
           "unit_price": 548.0,
           "code": "profoods:10000497",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 548
         },
         {
@@ -7228,7 +7227,7 @@
           "total": 1.0,
           "unit_price": 575.0,
           "code": "kikuya:10001355",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 575
         },
         {
@@ -7243,7 +7242,7 @@
           "total": 1.0,
           "unit_price": 578.0,
           "code": "profoods:10000493",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 528
         },
         {
@@ -7258,7 +7257,7 @@
           "total": 1.0,
           "unit_price": 590.0,
           "code": "nk:10000023",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 590
         },
         {
@@ -7273,7 +7272,7 @@
           "total": 1.0,
           "unit_price": 610.0,
           "code": "rakuten24:10252643",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 610
         },
         {
@@ -7288,7 +7287,7 @@
           "total": 1.0,
           "unit_price": 620.0,
           "code": "kikuya:10000015",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 620
         },
         {
@@ -7303,7 +7302,7 @@
           "total": 1.0,
           "unit_price": 625.0,
           "code": "kikuya:10000046",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 625
         },
         {
@@ -7318,14 +7317,14 @@
           "total": 1.0,
           "unit_price": 653.0,
           "code": "mamapan:10003811",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 653
         }
       ],
-      "fetched": 27,
-      "confirmed": 21,
+      "fetched": 26,
+      "confirmed": 20,
       "excluded_outlier": 0,
-      "updated": "2026-12-05 12:24 JST",
+      "updated": "2026-12-06 12:01 JST",
       "status": "pending"
     }
   }
