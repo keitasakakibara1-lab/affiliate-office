@@ -5,8 +5,8 @@
       "status": "「ワイヤレスマウス 静音」を企画済み"
     },
     "researcher": {
-      "done": 898,
-      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chos4JMRtxMGnogwS7c5w, path: /v1/messages, type: authentication_error)）"
+      "done": 905,
+      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgUfzaSbnzrCcu3HR8C, path: /v1/messages, type: authentication_error)）"
     },
     "writer": {
       "done": 10,
@@ -17,190 +17,15 @@
       "status": "審査通過"
     },
     "designer": {
-      "done": 904,
+      "done": 911,
       "status": "ランキング rank-mask-nonwoven を更新（状態: pending）"
     },
     "analyst": {
-      "done": 49,
+      "done": 50,
       "status": "収益を集計済み"
     }
   },
   "log": [
-    {
-      "t": "12/06 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-dog-food を更新（状態: pending）"
-    },
-    {
-      "t": "12/06 12:02",
-      "agent": "researcher",
-      "msg": "「キャットフード 成猫 2kg」: 取得90件→種類が合う90件→内容量を確認85件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/06 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-cat-food を更新（状態: pending）"
-    },
-    {
-      "t": "12/06 12:02",
-      "agent": "analyst",
-      "msg": "累計報酬0円・成果0件（実績データなし）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "researcher",
-      "msg": "「炭酸水 500ml 24本」: 取得90件→種類が合う47件→内容量を確認41件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "designer",
-      "msg": "ランキング rank-sparkling-water を更新（状態: published）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "researcher",
-      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcrgVyDrApQgeuxkSPQ, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chmcs1umv8gZwD6JeZGqP, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcsP41iJvxVRvcpYKtC, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:00",
-      "agent": "researcher",
-      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcsjRNB5CFtw7UmE7Np, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「麦茶 ティーバッグ 大容量」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「紅茶 ティーバッグ」: 取得90件→種類が合う58件→内容量を確認31件→掲載15件（極端な値5件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-black-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「ルイボスティー ティーバッグ」: 取得90件→種類が合う89件→内容量を確認54件→掲載15件（極端な値2件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-rooibos-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chmcu55aTvCrYFEnLKBbW, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcuQz92haLbg3mgawm3, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcuktDpocgpBcq7m5oJ, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「米 30kg」: 取得90件→種類が合う82件→内容量を確認50件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-rice-30kg を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcvSctv8Ncw7t1f2QKQ, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「鶏むね肉 2kg」: 取得29件→種類が合う14件→内容量を確認13件→掲載13件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-chicken-breast を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "researcher",
-      "msg": "「薄力粉 1kg」: 取得32件→種類が合う27件→内容量を確認21件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:01",
-      "agent": "designer",
-      "msg": "ランキング rank-flour-soft を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Mサイズ」: 取得14件→種類が合う12件→内容量を確認7件→掲載6件（極端な値1件を除外）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-m を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Lサイズ」: 取得20件→種類が合う17件→内容量を確認6件→掲載6件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-l を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chmcy71mYGW78RGC3iE8C, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmcyT8zCkrMxLJ3uk5qi, path: /v1/messages, type: authentication_error)）"
-    },
     {
       "t": "12/07 12:02",
       "agent": "researcher",
@@ -423,6 +248,181 @@
     },
     {
       "t": "12/08 16:28",
+      "agent": "analyst",
+      "msg": "累計報酬0円・成果0件（実績データなし）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgKwftRaVVccaGeESmT, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgLH2EBULFdvf6mn8pv, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgLcp6zhhBkjNmczELc, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgLxBwAmtmgENcR4pXf, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgMKV6GfigtDUjMcqvs, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:28",
+      "agent": "researcher",
+      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgMgHFA4GkXBMJdEdtt, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「紅茶 ティーバッグ」: 取得90件→種類が合う58件→内容量を確認31件→掲載15件（極端な値5件を除外）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "designer",
+      "msg": "ランキング rank-black-tea-bag を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgNMLVHQRYiyWaPPGeD, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgNgTSRVbRtHpQK3iXJ, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgP249eCcLAhDqwsSMt, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgPNBNGPM9YyY62p1yz, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgPiorbPt8fXQ2S7VYB, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgQ3pbZQ1wg4qmxQvYp, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "designer",
+      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgRMorUocCMy1Dz9nfc, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「薄力粉 1kg」: 取得31件→種類が合う26件→内容量を確認21件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "designer",
+      "msg": "ランキング rank-flour-soft を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Mサイズ」: 取得13件→種類が合う11件→内容量を確認7件→掲載6件（極端な値1件を除外）"
+    },
+    {
+      "t": "12/09 15:29",
+      "agent": "designer",
+      "msg": "ランキング rank-diaper-pants-m を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Lサイズ」: 取得19件→種類が合う16件→内容量を確認6件→掲載6件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "designer",
+      "msg": "ランキング rank-diaper-pants-l を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgSh9j1n5cnENLh2vDm, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgT2DgbfQAB6Dne2iy2, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgTMDwVffz9kdMQEZUh, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「単3 乾電池 アルカリ 20本」: 取得31件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "designer",
+      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「不織布マスク 100枚」: 取得70件→種類が合う24件→内容量を確認19件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "designer",
+      "msg": "ランキング rank-mask-nonwoven を更新（状態: pending）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgULR6k6fptrwaUzFA2, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:30",
+      "agent": "researcher",
+      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgUfzaSbnzrCcu3HR8C, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/09 15:30",
       "agent": "analyst",
       "msg": "累計報酬0円・成果0件（実績データなし）"
     }
@@ -4512,22 +4512,22 @@
           "total": 1.0,
           "unit_price": 1950.0,
           "code": "calinuts:10000333",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1780
         },
         {
           "name": "厳選2種類 素焼きミックスナッツ 3kg (1kg x 3袋) ミックスナッツ 送料無料 素焼きミックスナッツ プレミアム ミックスナッツ 素焼きナッツ 素焼きミックス おやつ おつまみ ヘルシー【無添加・無塩・植物油不使用】",
           "price": 6130,
           "shop": "NUT HYOUGO 商店",
-          "review_avg": 4.69,
-          "review_count": 42,
+          "review_avg": 4.7,
+          "review_count": 43,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00trtso.qyx0v9a0.g00trtso.qyx0w92b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnuthyougo%2Fitem014-3000a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnuthyougo%2Fi%2F10000220%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item014-3000.jpg?_ex=128x128",
           "postage": "込み",
           "total": 3.0,
           "unit_price": 2043.3333333333333,
           "code": "nuthyougo:10000220",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 6130
         },
         {
@@ -4542,7 +4542,7 @@
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000035",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2280
         },
         {
@@ -4557,7 +4557,7 @@
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000410",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2280
         },
         {
@@ -4572,7 +4572,7 @@
           "total": 1.0,
           "unit_price": 2380.0,
           "code": "nuthyougo:10000020",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2380
         },
         {
@@ -4587,7 +4587,7 @@
           "total": 1.0,
           "unit_price": 2400.0,
           "code": "nuthyougo:10000372",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2400
         },
         {
@@ -4602,7 +4602,7 @@
           "total": 1.0,
           "unit_price": 2480.0,
           "code": "nuthyougo:10000015",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2480
         },
         {
@@ -4617,22 +4617,22 @@
           "total": 2.1,
           "unit_price": 2500.0,
           "code": "fuchigami:10000468",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5250
         },
         {
           "name": "完全無添加 3種ミックスナッツ 2.1kg 700g×3袋 ( アーモンド クルミ カシューナッツ 入り)ナッツ おつまみ 無油 (ノンオイル) 無添加 素焼き 700g 送料無料 こめたつ 自然の蔵 ミックスナッツ 無塩 ナッツ 素焼き 送料無料",
           "price": 5280,
           "shop": "こめたつ",
-          "review_avg": 4.71,
-          "review_count": 38,
+          "review_avg": 4.72,
+          "review_count": 39,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxaro.qyx0vd6d.g00rxaro.qyx0wd72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuchigami%2Fmixnutsx3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuchigami%2Fi%2F10000466%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/mix/mix01-smnx3.jpg?_ex=128x128",
           "postage": "込み",
           "total": 2.1,
           "unit_price": 2514.285714285714,
           "code": "fuchigami:10000466",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5280
         },
         {
@@ -4647,7 +4647,7 @@
           "total": 0.7000000000000001,
           "unit_price": 2532.8571428571427,
           "code": "usagiya2001:10000001",
-          "n_seen": 18,
+          "n_seen": 19,
           "low_seen": 1773
         },
         {
@@ -4662,7 +4662,7 @@
           "total": 1.0,
           "unit_price": 2580.0,
           "code": "nuthyougo:10000432",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2580
         },
         {
@@ -4677,7 +4677,7 @@
           "total": 0.85,
           "unit_price": 2588.2352941176473,
           "code": "sucrenuts:10000074",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2200
         },
         {
@@ -4692,7 +4692,7 @@
           "total": 1.0,
           "unit_price": 2630.0,
           "code": "nuthyougo:10000019",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2630
         },
         {
@@ -4707,7 +4707,7 @@
           "total": 0.805,
           "unit_price": 2649.6894409937886,
           "code": "sake-sugita:10006868",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2133
         },
         {
@@ -4722,14 +4722,14 @@
           "total": 2.415,
           "unit_price": 2669.5652173913045,
           "code": "sake-sugita:10009665",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 6447
         }
       ],
       "fetched": 51,
       "confirmed": 36,
       "excluded_outlier": 0,
-      "updated": "2026-12-08 16:27 JST",
+      "updated": "2026-12-09 15:29 JST",
       "status": "pending"
     },
     "rank-chicken-breast": {
@@ -4971,15 +4971,15 @@
           "name": "マミーポコ パンツ M 74枚 3袋 ドラえもん ユニチャーム MamyPoko ベビー用 紙おむつ Mサイズ 6〜13kg 男の子 女の子 パンツタイプ 最大12時間吸収 トリプルブロック 大きめ 74枚×3 ケース販売【公式ショップ】",
           "price": 5181,
           "shop": "ユニ・チャームダイレクトショップ",
-          "review_avg": 4.84,
-          "review_count": 57,
+          "review_avg": 4.81,
+          "review_count": 58,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q215o.qyx0vce4.g00q215o.qyx0w76f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F101051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funicharm%2Fi%2F10002321%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/unicharm/cabinet/baby/mamypoko/101051.jpg?_ex=128x128",
           "postage": "別",
           "total": 222.0,
           "unit_price": 23.33783783783784,
           "code": "unicharm:10002321",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 5181
         },
         {
@@ -4994,7 +4994,7 @@
           "total": 46.0,
           "unit_price": 36.91304347826087,
           "code": "kurashikenkou:10214923",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 1698
         },
         {
@@ -5009,7 +5009,7 @@
           "total": 46.0,
           "unit_price": 36.91304347826087,
           "code": "irisplaza-r:10148661",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1698
         },
         {
@@ -5024,7 +5024,7 @@
           "total": 156.0,
           "unit_price": 37.65384615384615,
           "code": "mamababy:10193494",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5874
         },
         {
@@ -5039,7 +5039,7 @@
           "total": 184.0,
           "unit_price": 39.56521739130435,
           "code": "kurashikenkou:10214970",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 7280
         },
         {
@@ -5054,14 +5054,14 @@
           "total": 66.0,
           "unit_price": 102.72727272727273,
           "code": "kyarahouse:10133966",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5980
         }
       ],
       "fetched": 11,
       "confirmed": 7,
       "excluded_outlier": 1,
-      "updated": "2026-12-08 16:27 JST",
+      "updated": "2026-12-09 15:29 JST",
       "status": "pending"
     },
     "rank-diaper-pants-l": {
@@ -5093,7 +5093,7 @@
           "total": 186.0,
           "unit_price": 27.85483870967742,
           "code": "unicharm:10002322",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 5181
         },
         {
@@ -5108,7 +5108,7 @@
           "total": 168.0,
           "unit_price": 32.023809523809526,
           "code": "a-price:11129055",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5380
         },
         {
@@ -5123,7 +5123,7 @@
           "total": 186.0,
           "unit_price": 32.25268817204301,
           "code": "mamababy:10176129",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5999
         },
         {
@@ -5138,7 +5138,7 @@
           "total": 132.0,
           "unit_price": 44.5,
           "code": "mamababy:10193494",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 5874
         },
         {
@@ -5153,7 +5153,7 @@
           "total": 120.0,
           "unit_price": 57.56666666666667,
           "code": "unicharm:10001433",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 6908
         },
         {
@@ -5168,14 +5168,14 @@
           "total": 30.0,
           "unit_price": 58.666666666666664,
           "code": "unicharm:10000785",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1760
         }
       ],
       "fetched": 16,
       "confirmed": 6,
       "excluded_outlier": 0,
-      "updated": "2026-12-08 16:27 JST",
+      "updated": "2026-12-09 15:30 JST",
       "status": "pending"
     },
     "rank-detergent-laundry": {
@@ -5908,7 +5908,7 @@
           "total": 20.0,
           "unit_price": 55.0,
           "code": "superdeal:10004026",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1100
         },
         {
@@ -5923,7 +5923,7 @@
           "total": 20.0,
           "unit_price": 64.95,
           "code": "oobikiyaking:10052925",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1299
         },
         {
@@ -5938,7 +5938,7 @@
           "total": 20.0,
           "unit_price": 77.25,
           "code": "jism:10849241",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1545
         },
         {
@@ -5953,7 +5953,7 @@
           "total": 20.0,
           "unit_price": 92.0,
           "code": "yamada-denki:10140570",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1840
         },
         {
@@ -5968,7 +5968,7 @@
           "total": 20.0,
           "unit_price": 98.2,
           "code": "thinkrich:10001116",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1964
         },
         {
@@ -5983,12 +5983,12 @@
           "total": 20.0,
           "unit_price": 98.25,
           "code": "payoff:10017603",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1965
         },
         {
           "name": "パナソニック アルカリ乾電池単3形 20本パック LR6NJ/20SW Panasonic EVOLTA NEO [LR6NJ20SW]",
-          "price": 2022,
+          "price": 2032,
           "shop": "Joshin web 家電とPCの大型専門店",
           "review_avg": 4.95,
           "review_count": 22,
@@ -5996,9 +5996,9 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0638/4549077899071.jpg?_ex=128x128",
           "postage": "別",
           "total": 20.0,
-          "unit_price": 101.1,
+          "unit_price": 101.6,
           "code": "jism:11652793",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1982
         },
         {
@@ -6013,7 +6013,7 @@
           "total": 20.0,
           "unit_price": 102.85,
           "code": "jism:11020886",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 2057
         },
         {
@@ -6028,7 +6028,7 @@
           "total": 20.0,
           "unit_price": 103.85,
           "code": "thinkrich:10006183",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 2077
         },
         {
@@ -6043,7 +6043,7 @@
           "total": 20.0,
           "unit_price": 114.5,
           "code": "superdeal:10001442",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 2290
         },
         {
@@ -6058,7 +6058,7 @@
           "total": 20.0,
           "unit_price": 125.5,
           "code": "biccamera:10047996",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 2510
         },
         {
@@ -6073,14 +6073,14 @@
           "total": 20.0,
           "unit_price": 132.0,
           "code": "biccamera:11558076",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 2640
         }
       ],
       "fetched": 28,
       "confirmed": 12,
       "excluded_outlier": 0,
-      "updated": "2026-12-07 12:02 JST",
+      "updated": "2026-12-09 15:30 JST",
       "status": "pending"
     },
     "rank-mask-nonwoven": {
@@ -6112,7 +6112,7 @@
           "total": 100.0,
           "unit_price": 10.0,
           "code": "rennkou-syouji:10017124",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1000
         },
         {
@@ -6127,7 +6127,7 @@
           "total": 100.0,
           "unit_price": 10.0,
           "code": "rennkou-syouji:10017674",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1000
         },
         {
@@ -6142,7 +6142,7 @@
           "total": 100.0,
           "unit_price": 11.0,
           "code": "trinity-cosme:10000104",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1100
         },
         {
@@ -6157,8 +6157,23 @@
           "total": 100.0,
           "unit_price": 11.0,
           "code": "trinity-cosme:10000105",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1100
+        },
+        {
+          "name": "冷感マスク 冷感不織布 マスク 100枚 高機能 99％カット ホワイト 50枚入 2箱 セット 普通 小顔 サイズ 使い捨て 3層 ヒロコーポレーション 非医療用 接触冷感 ひんやり 冷たい クール 毛羽立たない ツルツル COOL プリーツ",
+          "price": 1540,
+          "shop": "DINOM",
+          "review_avg": 4.59,
+          "review_count": 920,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00trc8o.qyx0ve2b.g00trc8o.qyx0w5c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdinom-upsw%2F1000568%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdinom-upsw%2Fi%2F10000217%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dinom-upsw/cabinet/zakka/jyokin/coolmask/imgrc0104748137.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 100.0,
+          "unit_price": 15.4,
+          "code": "dinom-upsw:10000217",
+          "n_seen": 33,
+          "low_seen": 1540
         },
         {
           "name": "快適 ダブルワイヤー 不織布 マスク 100枚 ( 2箱セット ) ふつうサイズ | 息がしやすい 耳が痛くなりにくい 男性 女性 大人 3層構造 99％カット Wワイヤー 使い捨て 口元快適 ウイルス 飛沫 花粉 ハウスダスト PM2.5 かぜ",
@@ -6172,23 +6187,8 @@
           "total": 100.0,
           "unit_price": 15.84,
           "code": "dinom-upsw:10000329",
-          "n_seen": 30,
+          "n_seen": 31,
           "low_seen": 1584
-        },
-        {
-          "name": "冷感マスク 冷感不織布 マスク 100枚 高機能 99％カット ホワイト 50枚入 2箱 セット 普通 小顔 サイズ 使い捨て 3層 ヒロコーポレーション 非医療用 接触冷感 ひんやり 冷たい クール 毛羽立たない ツルツル COOL プリーツ",
-          "price": 1628,
-          "shop": "DINOM",
-          "review_avg": 4.59,
-          "review_count": 920,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00trc8o.qyx0ve2b.g00trc8o.qyx0w5c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdinom-upsw%2F1000568%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdinom-upsw%2Fi%2F10000217%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dinom-upsw/cabinet/zakka/jyokin/coolmask/imgrc0104748137.jpg?_ex=128x128",
-          "postage": "込み",
-          "total": 100.0,
-          "unit_price": 16.28,
-          "code": "dinom-upsw:10000217",
-          "n_seen": 32,
-          "low_seen": 1540
         },
         {
           "name": "耳にやさしい サージカルマスク 不織布 マスク 100枚 (50枚入 2箱セット) 白 ふつうサイズ 長谷川綿行 国内医療機器メーカー製造 日本マスク工業会会員 耳が痛くなりにくい JIS規格適合 耳にやさしいマスク",
@@ -6202,7 +6202,7 @@
           "total": 100.0,
           "unit_price": 16.94,
           "code": "dinom-upsw:10000205",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1694
         },
         {
@@ -6217,7 +6217,7 @@
           "total": 100.0,
           "unit_price": 18.9,
           "code": "shinko9868:10000185",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1890
         },
         {
@@ -6232,7 +6232,7 @@
           "total": 100.0,
           "unit_price": 19.9,
           "code": "shinko9868:10000247",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1890
         },
         {
@@ -6247,7 +6247,7 @@
           "total": 100.0,
           "unit_price": 19.9,
           "code": "shinko9868:10000244",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1890
         },
         {
@@ -6262,7 +6262,7 @@
           "total": 100.0,
           "unit_price": 26.8,
           "code": "topvalue:10000068",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2680
         },
         {
@@ -6277,7 +6277,7 @@
           "total": 100.0,
           "unit_price": 26.8,
           "code": "topvalue:10000181",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2680
         },
         {
@@ -6292,7 +6292,7 @@
           "total": 100.0,
           "unit_price": 27.4,
           "code": "ohohomaskshop:10000055",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2740
         },
         {
@@ -6307,7 +6307,7 @@
           "total": 100.0,
           "unit_price": 27.99,
           "code": "topvalue:10000075",
-          "n_seen": 21,
+          "n_seen": 22,
           "low_seen": 2799
         },
         {
@@ -6322,14 +6322,14 @@
           "total": 100.0,
           "unit_price": 29.8,
           "code": "isoda:10000079",
-          "n_seen": 12,
+          "n_seen": 13,
           "low_seen": 2980
         }
       ],
       "fetched": 24,
       "confirmed": 19,
       "excluded_outlier": 0,
-      "updated": "2026-12-08 16:27 JST",
+      "updated": "2026-12-09 15:30 JST",
       "status": "pending"
     },
     "rank-dog-food": {
@@ -6858,7 +6858,7 @@
           "total": 100.0,
           "unit_price": 15.9,
           "code": "tealife-cafe:10000022",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1590
         },
         {
@@ -6866,14 +6866,14 @@
           "price": 1000,
           "shop": "ハンファダイレクト楽天市場店",
           "review_avg": 4.51,
-          "review_count": 5740,
+          "review_count": 5748,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qjlso.qyx0v2f7.g00qjlso.qyx0w8e3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanwha%2Fcf-h-tea-2set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanwha%2Fi%2F10001756%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanwha/cabinet/09813689/imgrc0149396897.jpg?_ex=128x128",
           "postage": "込み",
           "total": 50.0,
           "unit_price": 20.0,
           "code": "hanwha:10001756",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1000
         },
         {
@@ -6888,7 +6888,7 @@
           "total": 50.0,
           "unit_price": 20.0,
           "code": "kaisenshop:10015437",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1000
         },
         {
@@ -6903,7 +6903,7 @@
           "total": 50.0,
           "unit_price": 21.6,
           "code": "arahata:10001288",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1080
         },
         {
@@ -6918,7 +6918,7 @@
           "total": 66.0,
           "unit_price": 25.0,
           "code": "suisya:10000052",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1650
         },
         {
@@ -6933,7 +6933,7 @@
           "total": 60.0,
           "unit_price": 31.0,
           "code": "suisya:10001458",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1860
         },
         {
@@ -6948,7 +6948,7 @@
           "total": 75.0,
           "unit_price": 32.53333333333333,
           "code": "all-gourmet:10000171",
-          "n_seen": 29,
+          "n_seen": 30,
           "low_seen": 2440
         },
         {
@@ -6963,7 +6963,7 @@
           "total": 125.0,
           "unit_price": 37.584,
           "code": "pricept:10000874",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 4698
         },
         {
@@ -6978,7 +6978,7 @@
           "total": 50.0,
           "unit_price": 43.2,
           "code": "torisetsu:10000003",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 2160
         },
         {
@@ -6993,7 +6993,7 @@
           "total": 25.0,
           "unit_price": 43.2,
           "code": "nenrin:10000745",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 1080
         },
         {
@@ -7008,7 +7008,7 @@
           "total": 24.0,
           "unit_price": 49.5,
           "code": "torisetsu:10000012",
-          "n_seen": 28,
+          "n_seen": 29,
           "low_seen": 1188
         },
         {
@@ -7023,7 +7023,7 @@
           "total": 30.0,
           "unit_price": 52.2,
           "code": "tateishien:10000768",
-          "n_seen": 13,
+          "n_seen": 14,
           "low_seen": 1566
         },
         {
@@ -7038,7 +7038,7 @@
           "total": 20.0,
           "unit_price": 54.0,
           "code": "granjapon:10000001",
-          "n_seen": 31,
+          "n_seen": 32,
           "low_seen": 1080
         },
         {
@@ -7053,7 +7053,7 @@
           "total": 18.0,
           "unit_price": 55.55555555555556,
           "code": "ujitawara-seichajyo:10000221",
-          "n_seen": 17,
+          "n_seen": 18,
           "low_seen": 1000
         },
         {
@@ -7068,14 +7068,14 @@
           "total": 24.0,
           "unit_price": 57.916666666666664,
           "code": "nenrin:10000621",
-          "n_seen": 9,
+          "n_seen": 10,
           "low_seen": 1390
         }
       ],
       "fetched": 58,
       "confirmed": 31,
       "excluded_outlier": 5,
-      "updated": "2026-12-08 16:26 JST",
+      "updated": "2026-12-09 15:29 JST",
       "status": "pending"
     },
     "rank-flour-soft": {
@@ -7107,7 +7107,7 @@
           "total": 1.0,
           "unit_price": 324.0,
           "code": "owari:10000332",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 324
         },
         {
@@ -7122,7 +7122,7 @@
           "total": 1.0,
           "unit_price": 350.0,
           "code": "kago-cyoku:10000260",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 298
         },
         {
@@ -7137,7 +7137,7 @@
           "total": 1.0,
           "unit_price": 494.0,
           "code": "profoods:10000496",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 494
         },
         {
@@ -7152,7 +7152,7 @@
           "total": 1.0,
           "unit_price": 505.0,
           "code": "marusanpantry:10004509",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 505
         },
         {
@@ -7167,7 +7167,7 @@
           "total": 1.0,
           "unit_price": 505.0,
           "code": "marusanpantry:10000009",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 505
         },
         {
@@ -7182,7 +7182,7 @@
           "total": 1.0,
           "unit_price": 530.0,
           "code": "kikuya:10000005",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 530
         },
         {
@@ -7197,7 +7197,7 @@
           "total": 1.0,
           "unit_price": 541.0,
           "code": "marusanpantry:10000010",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 541
         },
         {
@@ -7212,7 +7212,7 @@
           "total": 1.0,
           "unit_price": 548.0,
           "code": "profoods:10000497",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 548
         },
         {
@@ -7227,7 +7227,7 @@
           "total": 1.0,
           "unit_price": 575.0,
           "code": "kikuya:10001355",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 575
         },
         {
@@ -7242,7 +7242,7 @@
           "total": 1.0,
           "unit_price": 578.0,
           "code": "profoods:10000493",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 528
         },
         {
@@ -7257,7 +7257,7 @@
           "total": 1.0,
           "unit_price": 590.0,
           "code": "nk:10000023",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 590
         },
         {
@@ -7272,7 +7272,7 @@
           "total": 1.0,
           "unit_price": 610.0,
           "code": "rakuten24:10252643",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 610
         },
         {
@@ -7287,7 +7287,7 @@
           "total": 1.0,
           "unit_price": 620.0,
           "code": "kikuya:10000015",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 620
         },
         {
@@ -7302,7 +7302,7 @@
           "total": 1.0,
           "unit_price": 625.0,
           "code": "kikuya:10000046",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 625
         },
         {
@@ -7317,14 +7317,14 @@
           "total": 1.0,
           "unit_price": 653.0,
           "code": "mamapan:10003811",
-          "n_seen": 32,
+          "n_seen": 33,
           "low_seen": 653
         }
       ],
       "fetched": 26,
-      "confirmed": 20,
+      "confirmed": 21,
       "excluded_outlier": 0,
-      "updated": "2026-12-08 16:27 JST",
+      "updated": "2026-12-09 15:29 JST",
       "status": "pending"
     }
   }
