@@ -5,8 +5,8 @@
       "status": "「ワイヤレスマウス 静音」を企画済み"
     },
     "researcher": {
-      "done": 905,
-      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgUfzaSbnzrCcu3HR8C, path: /v1/messages, type: authentication_error)）"
+      "done": 906,
+      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssHn4fvE9o6PVPHoVYr, path: /v1/messages, type: authentication_error)）"
     },
     "writer": {
       "done": 10,
@@ -17,160 +17,15 @@
       "status": "審査通過"
     },
     "designer": {
-      "done": 911,
-      "status": "ランキング rank-mask-nonwoven を更新（状態: pending）"
+      "done": 912,
+      "status": "ランキング rank-mixed-nuts を更新（状態: pending）"
     },
     "analyst": {
-      "done": 50,
+      "done": 51,
       "status": "収益を集計済み"
     }
   },
   "log": [
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「ゴミ袋 45L 100枚」: 取得19件→種類が合う19件→内容量を確認15件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-trash-bag-45l を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「単3 乾電池 アルカリ 20本」: 取得31件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「不織布マスク 100枚」: 取得69件→種類が合う24件→内容量を確認19件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "designer",
-      "msg": "ランキング rank-mask-nonwoven を更新（状態: pending）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChmczrWChXMx9tJ5FHPUV, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "researcher",
-      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chmd1CvXTGynfR2zcHETD, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/07 12:02",
-      "agent": "analyst",
-      "msg": "累計報酬0円・成果0件（実績データなし）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChoruByhYE1RNzB4ZRu3k, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChoruY5RhfGc5eKg14p88, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorusUjphwRPpZ715pou, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorvDN4czPp4AazYsnNs, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorvZrc5TrwLULAo4Scr, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorvurPi8E1UaKqTCauc, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「紅茶 ティーバッグ」: 取得90件→種類が合う58件→内容量を確認31件→掲載15件（極端な値5件を除外）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "designer",
-      "msg": "ランキング rank-black-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「ルイボスティー ティーバッグ」: 取得90件→種類が合う89件→内容量を確認54件→掲載15件（極端な値2件を除外）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "designer",
-      "msg": "ランキング rank-rooibos-tea-bag を更新（状態: pending）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorwyYfz2eiXgEXWCzkB, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorxMr6h2sZiqTEjc8XF, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chorxi815st9gjTHu8ppT, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:26",
-      "agent": "researcher",
-      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chory4gG4eK4AwzDUaTqp, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "researcher",
-      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChoryRDHmy4P7BokPPaeu, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "researcher",
-      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "researcher",
-      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "designer",
-      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "researcher",
-      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
-    },
-    {
-      "t": "12/08 16:27",
-      "agent": "researcher",
-      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChorzofRw51hLcyUympkN, path: /v1/messages, type: authentication_error)）"
-    },
     {
       "t": "12/08 16:27",
       "agent": "researcher",
@@ -423,6 +278,151 @@
     },
     {
       "t": "12/09 15:30",
+      "agent": "analyst",
+      "msg": "累計報酬0円・成果0件（実績データなし）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss8mCqNeNSz46rnnT81, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss96m55PDzR1HgWSEfU, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss9SYwVk4CfBYB6Snp4, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss9nVk4Cca8HDVNs4ZF, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssA9LNohmw24NPwABDe, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssAVfkMwVy6tpQggDG2, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:11",
+      "agent": "researcher",
+      "msg": "「紅茶 ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssAs47VBEFiu1ZQ2RtW, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssBDMWaLk9dXNys9pVQ, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssBYgMMgvXmdZd8wmeZ, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssBudBAFQcxqYBM7g5h, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssCFgBuQXSS16Nssh4b, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssCc5GG6LV3BvszmkiR, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssCxTrnY34LoyQESquF, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「ミックスナッツ 無塩 1kg」: 取得54件→種類が合う50件→内容量を確認36件→掲載15件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "designer",
+      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssEJcbAc6WcyxsW1eU4, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「薄力粉 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssEeVSCVa3koXaFjdp1, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Mサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssEzJoBHo5zhFnTbfzw, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:12",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Lサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssFL3CY5V9VtNxsrgSS, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssFfdfbnNqRfMTDoTaa, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssG1NKZYxVqKLMFmcRJ, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssGLwnrmjGTcqdn3zDW, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「単3 乾電池 アルカリ 20本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssGghgXh5gnYBHqhpTv, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「不織布マスク 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssH2fEQQz6K7Q958q9E, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssHQpk2ZtX2vfYRPxkC, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
+      "agent": "researcher",
+      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssHn4fvE9o6PVPHoVYr, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/10 19:13",
       "agent": "analyst",
       "msg": "累計報酬0円・成果0件（実績データなし）"
     }
@@ -4505,14 +4505,14 @@
           "price": 1950,
           "shop": "calinuts",
           "review_avg": 4.61,
-          "review_count": 109,
+          "review_count": 110,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00s4zro.qyx0v74a.g00s4zro.qyx0w1d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2Fselectplus-25g-40ea%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcalinuts%2Fi%2F10000333%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/selectplus-25g-40ea/20261124-select25g-r.jpg?_ex=128x128",
           "postage": "別",
           "total": 1.0,
           "unit_price": 1950.0,
           "code": "calinuts:10000333",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1780
         },
         {
@@ -4527,7 +4527,7 @@
           "total": 3.0,
           "unit_price": 2043.3333333333333,
           "code": "nuthyougo:10000220",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 6130
         },
         {
@@ -4535,14 +4535,14 @@
           "price": 2280,
           "shop": "NUT HYOUGO 商店",
           "review_avg": 4.61,
-          "review_count": 566,
+          "review_count": 567,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00trtso.qyx0v9a0.g00trtso.qyx0w92b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnuthyougo%2Fitem023%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnuthyougo%2Fi%2F10000035%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item023.jpg?_ex=128x128",
           "postage": "込み",
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000035",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2280
         },
         {
@@ -4557,7 +4557,7 @@
           "total": 1.0,
           "unit_price": 2280.0,
           "code": "nuthyougo:10000410",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2280
         },
         {
@@ -4572,7 +4572,7 @@
           "total": 1.0,
           "unit_price": 2380.0,
           "code": "nuthyougo:10000020",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2380
         },
         {
@@ -4587,7 +4587,7 @@
           "total": 1.0,
           "unit_price": 2400.0,
           "code": "nuthyougo:10000372",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2400
         },
         {
@@ -4602,7 +4602,7 @@
           "total": 1.0,
           "unit_price": 2480.0,
           "code": "nuthyougo:10000015",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2480
         },
         {
@@ -4617,7 +4617,7 @@
           "total": 2.1,
           "unit_price": 2500.0,
           "code": "fuchigami:10000468",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 5250
         },
         {
@@ -4632,7 +4632,7 @@
           "total": 2.1,
           "unit_price": 2514.285714285714,
           "code": "fuchigami:10000466",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 5280
         },
         {
@@ -4647,7 +4647,7 @@
           "total": 0.7000000000000001,
           "unit_price": 2532.8571428571427,
           "code": "usagiya2001:10000001",
-          "n_seen": 19,
+          "n_seen": 20,
           "low_seen": 1773
         },
         {
@@ -4662,7 +4662,7 @@
           "total": 1.0,
           "unit_price": 2580.0,
           "code": "nuthyougo:10000432",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2580
         },
         {
@@ -4677,7 +4677,7 @@
           "total": 0.85,
           "unit_price": 2588.2352941176473,
           "code": "sucrenuts:10000074",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2200
         },
         {
@@ -4692,7 +4692,7 @@
           "total": 1.0,
           "unit_price": 2630.0,
           "code": "nuthyougo:10000019",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2630
         },
         {
@@ -4707,7 +4707,7 @@
           "total": 0.805,
           "unit_price": 2649.6894409937886,
           "code": "sake-sugita:10006868",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2133
         },
         {
@@ -4722,14 +4722,14 @@
           "total": 2.415,
           "unit_price": 2669.5652173913045,
           "code": "sake-sugita:10009665",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 6447
         }
       ],
-      "fetched": 51,
+      "fetched": 50,
       "confirmed": 36,
       "excluded_outlier": 0,
-      "updated": "2026-12-09 15:29 JST",
+      "updated": "2026-12-10 19:12 JST",
       "status": "pending"
     },
     "rank-chicken-breast": {
