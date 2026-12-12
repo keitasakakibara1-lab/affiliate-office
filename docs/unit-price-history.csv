@@ -59,6 +59,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-12-07,battery-aa,55.0,99.67,12
 2026-12-09,battery-aa,55.0,99.92,12
 2026-12-11,battery-aa,55.0,99.92,12
+2026-12-12,battery-aa,55.0,102.22,12
 2026-11-06,black-tea-bag,15.9,37.58,15
 2026-11-07,black-tea-bag,15.9,36.53,15
 2026-11-08,black-tea-bag,15.9,36.53,15
@@ -527,6 +528,7 @@ date,ranking,min_unit_price,median_unit_price,items
 2026-12-01,oatmeal,1060.0,1450.0,6
 2026-12-03,oatmeal,1060.0,1450.0,6
 2026-12-04,oatmeal,1060.0,1450.0,6
+2026-12-12,oatmeal,1060.0,1450.0,6
 2026-11-06,pasta-dry,349.33,410.4,15
 2026-11-07,pasta-dry,349.33,410.4,15
 2026-11-08,pasta-dry,349.33,410.4,15

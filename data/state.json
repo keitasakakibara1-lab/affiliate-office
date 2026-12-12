@@ -5,8 +5,8 @@
       "status": "「ワイヤレスマウス 静音」を企画済み"
     },
     "researcher": {
-      "done": 907,
-      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChurhHggg2B3kNmqBvX36, path: /v1/messages, type: authentication_error)）"
+      "done": 909,
+      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmvjZhwLVar9kJ5q6za, path: /v1/messages, type: authentication_error)）"
     },
     "writer": {
       "done": 10,
@@ -17,165 +17,15 @@
       "status": "審査通過"
     },
     "designer": {
-      "done": 913,
+      "done": 915,
       "status": "ランキング rank-battery-aa を更新（状態: pending）"
     },
     "analyst": {
-      "done": 52,
+      "done": 53,
       "status": "収益を集計済み"
     }
   },
   "log": [
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgQ3pbZQ1wg4qmxQvYp, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「オートミール 1kg」は内容量を確認できた商品が4件のみ。更新を見送り"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「ミックスナッツ 無塩 1kg」: 取得55件→種類が合う51件→内容量を確認36件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "designer",
-      "msg": "ランキング rank-mixed-nuts を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が1件のみ。更新を見送り"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgRMorUocCMy1Dz9nfc, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「薄力粉 1kg」: 取得31件→種類が合う26件→内容量を確認21件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "designer",
-      "msg": "ランキング rank-flour-soft を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Mサイズ」: 取得13件→種類が合う11件→内容量を確認7件→掲載6件（極端な値1件を除外）"
-    },
-    {
-      "t": "12/09 15:29",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-m を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Lサイズ」: 取得19件→種類が合う16件→内容量を確認6件→掲載6件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "designer",
-      "msg": "ランキング rank-diaper-pants-l を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgSh9j1n5cnENLh2vDm, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgT2DgbfQAB6Dne2iy2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgTMDwVffz9kdMQEZUh, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「単3 乾電池 アルカリ 20本」: 取得31件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "designer",
-      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「不織布マスク 100枚」: 取得70件→種類が合う24件→内容量を確認19件→掲載15件（極端な値0件を除外）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "designer",
-      "msg": "ランキング rank-mask-nonwoven を更新（状態: pending）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgULR6k6fptrwaUzFA2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "researcher",
-      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqgUfzaSbnzrCcu3HR8C, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/09 15:30",
-      "agent": "analyst",
-      "msg": "累計報酬0円・成果0件（実績データなし）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss8mCqNeNSz46rnnT81, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss96m55PDzR1HgWSEfU, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss9SYwVk4CfBYB6Snp4, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chss9nVk4Cca8HDVNs4ZF, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssA9LNohmw24NPwABDe, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssAVfkMwVy6tpQggDG2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:11",
-      "agent": "researcher",
-      "msg": "「紅茶 ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssAs47VBEFiu1ZQ2RtW, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/10 19:12",
-      "agent": "researcher",
-      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChssBDMWaLk9dXNys9pVQ, path: /v1/messages, type: authentication_error)）"
-    },
     {
       "t": "12/10 19:12",
       "agent": "researcher",
@@ -423,6 +273,156 @@
     },
     {
       "t": "12/11 20:26",
+      "agent": "analyst",
+      "msg": "累計報酬0円・成果0件（実績データなし）"
+    },
+    {
+      "t": "12/12 20:43",
+      "agent": "researcher",
+      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmn55DvUTd41NyAk5Wz, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:43",
+      "agent": "researcher",
+      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmnQN5e3NShumt5hY5n, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:43",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmnjLbmAquHiLBSYrQs, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:43",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmo5Bh28ENwsCEm3fPk, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:43",
+      "agent": "researcher",
+      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmoQBSP2X5dGDMRMrxS, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmokHAqVeCKjSndTa9j, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「紅茶 ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmp5ovgpYukEuL6fVzu, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmpR9Gh2eBhTmaSw1ud, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmpkHTFhZgtu3w7ZZBs, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmq5HhXCVbD26x1s9jd, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmqQLBHvTt2FjJPxFq2, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmqjCFHm4f4DY7cA9Tr, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmr5A3RKthregj7tDoi, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「オートミール 1kg」: 取得17件→種類が合う8件→内容量を確認6件→掲載6件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "designer",
+      "msg": "ランキング rank-oatmeal を更新（状態: pending）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「ミックスナッツ 無塩 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmrjqxeF7gDfMywDqPL, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「ツナ缶 24缶」は内容量を確認できた商品が3件のみ。更新を見送り"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmsPwgF3VY8SZDSXd1k, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「薄力粉 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmsjjoKYCzMMUkcpJKU, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:44",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Mサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmt4tUBy8x9vvuEhMos, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Lサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmtQZf7861XQ1sZMCxc, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmtjZQQJietZR1EBTbm, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmu61UHmfgsBLptYFpN, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmuQtXuzrXf4L8MRxpe, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「単3 乾電池 アルカリ 20本」: 取得30件→種類が合う28件→内容量を確認12件→掲載12件（極端な値0件を除外）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "designer",
+      "msg": "ランキング rank-battery-aa を更新（状態: pending）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「不織布マスク 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011Chwmv4i7BUT7iq6ntd1ha, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmvQHbcLWiv6dDPhtfF, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
+      "agent": "researcher",
+      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011ChwmvjZhwLVar9kJ5q6za, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/12 20:45",
       "agent": "analyst",
       "msg": "累計報酬0円・成果0件（実績データなし）"
     }
@@ -5908,7 +5908,7 @@
           "total": 20.0,
           "unit_price": 55.0,
           "code": "superdeal:10004026",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1100
         },
         {
@@ -5923,7 +5923,7 @@
           "total": 20.0,
           "unit_price": 64.95,
           "code": "oobikiyaking:10052925",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1299
         },
         {
@@ -5938,23 +5938,8 @@
           "total": 20.0,
           "unit_price": 77.25,
           "code": "jism:10849241",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1545
-        },
-        {
-          "name": "パナソニック LR6EJ/20SW 単3形 アルカリ乾電池 「エボルタ」20本入り",
-          "price": 1840,
-          "shop": "ヤマダ電機 楽天市場店",
-          "review_avg": 4.6,
-          "review_count": 20,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.qyx0v4ce.g00t3jpo.qyx0w6d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F702041011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10140570%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000233/702041011.jpg?_ex=128x128",
-          "postage": "別",
-          "total": 20.0,
-          "unit_price": 92.0,
-          "code": "yamada-denki:10140570",
-          "n_seen": 33,
-          "low_seen": 1840
         },
         {
           "name": "Panasonic LR6EJ/20SW パナソニック LR6EJ20SW EVOLTA エボルタ 単3形 アルカリ乾電池 20本 パック 送料無料 【SK04819】",
@@ -5968,7 +5953,7 @@
           "total": 20.0,
           "unit_price": 98.2,
           "code": "thinkrich:10001116",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1964
         },
         {
@@ -5983,7 +5968,7 @@
           "total": 20.0,
           "unit_price": 98.25,
           "code": "payoff:10017603",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1965
         },
         {
@@ -5998,7 +5983,7 @@
           "total": 20.0,
           "unit_price": 101.6,
           "code": "jism:11652793",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 1982
         },
         {
@@ -6013,8 +5998,23 @@
           "total": 20.0,
           "unit_price": 102.85,
           "code": "jism:11020886",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2057
+        },
+        {
+          "name": "パナソニック LR6EJ/20SW 単3形 アルカリ乾電池 「エボルタ」20本入り",
+          "price": 2057,
+          "shop": "ヤマダ電機 楽天市場店",
+          "review_avg": 4.6,
+          "review_count": 20,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.qyx0v4ce.g00t3jpo.qyx0w6d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F702041011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10140570%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000233/702041011.jpg?_ex=128x128",
+          "postage": "別",
+          "total": 20.0,
+          "unit_price": 102.85,
+          "code": "yamada-denki:10140570",
+          "n_seen": 34,
+          "low_seen": 1840
         },
         {
           "name": "パナソニック EVOLTA NEO 単3形アルカリ乾電池 20本パック 日本製 LR6NJ/20SW Panasonic 送料無料 【SK04074】",
@@ -6028,7 +6028,7 @@
           "total": 20.0,
           "unit_price": 103.85,
           "code": "thinkrich:10006183",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2077
         },
         {
@@ -6036,14 +6036,14 @@
           "price": 2290,
           "shop": "楽天スーパーDEALSHOP",
           "review_avg": 4.77,
-          "review_count": 186,
+          "review_count": 187,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t81xo.qyx0v91d.g00t81xo.qyx0w2f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuperdeal%2F11208lr6nj20sw20211118%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuperdeal%2Fi%2F10001442%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/superdeal/cabinet/08169754/imgrc0217296628.jpg?_ex=128x128",
           "postage": "込み",
           "total": 20.0,
           "unit_price": 114.5,
           "code": "superdeal:10001442",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2290
         },
         {
@@ -6058,7 +6058,7 @@
           "total": 20.0,
           "unit_price": 125.5,
           "code": "biccamera:10047996",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2510
         },
         {
@@ -6073,14 +6073,14 @@
           "total": 20.0,
           "unit_price": 132.0,
           "code": "biccamera:11558076",
-          "n_seen": 33,
+          "n_seen": 34,
           "low_seen": 2640
         }
       ],
       "fetched": 28,
       "confirmed": 12,
       "excluded_outlier": 0,
-      "updated": "2026-12-11 20:26 JST",
+      "updated": "2026-12-12 20:45 JST",
       "status": "pending"
     },
     "rank-mask-nonwoven": {
@@ -7325,6 +7325,120 @@
       "confirmed": 21,
       "excluded_outlier": 0,
       "updated": "2026-12-09 15:29 JST",
+      "status": "pending"
+    },
+    "rank-oatmeal": {
+      "slug": "rank-oatmeal",
+      "id": "oatmeal",
+      "group": "食品",
+      "keyword": "オートミール 1kg",
+      "title": "オートミールの単価ランキング｜1kgあたりの価格で比べる",
+      "basis": {
+        "base": "kg",
+        "label": "1kgあたり"
+      },
+      "notes": [
+        "ロールドオーツ・クイックオーツなど、種類によって食感と調理時間が違います。",
+        "原料の産地やグルテンに関する表記は商品ページで確認してください。",
+        "送料が別の商品があります。表の送料表示を確認し、合計で比べてください。"
+      ],
+      "default_qty": 1,
+      "items": [
+        {
+          "name": "オートミール 1kg クイックオーツ オーツ麦 燕麦 高品質 業務用 食物繊維 鉄分 カルシウム 不溶性 水溶性 ダイエット 筋トレ 置き換え食品 ヘルシー 健康 保存便利チャック付き袋使用『無添加・無塩・植物油不使用』",
+          "price": 1060,
+          "shop": "NUT HYOUGO 商店",
+          "review_avg": 4.66,
+          "review_count": 41,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00trtso.qyx0v9a0.g00trtso.qyx0w92b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnuthyougo%2F8-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnuthyougo%2Fi%2F10000200%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item161-1000.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 1.0,
+          "unit_price": 1060.0,
+          "code": "nuthyougo:10000200",
+          "n_seen": 29,
+          "low_seen": 1060
+        },
+        {
+          "name": "オートミール 1kg クイックオーツ オーツ麦 燕麦 高品質 業務用 食物繊維 鉄分 カルシウム 不溶性 水溶性 ダイエット 筋トレ 置き換え食品 ヘルシー 健康 保存便利チャック付き袋使用『無添加・無塩・植物油不使用』",
+          "price": 1060,
+          "shop": "NUT HYOUGO 商店",
+          "review_avg": 4.77,
+          "review_count": 31,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00trtso.qyx0v9a0.g00trtso.qyx0w92b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnuthyougo%2Fitem163%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnuthyougo%2Fi%2F10000174%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item161-1000.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 1.0,
+          "unit_price": 1060.0,
+          "code": "nuthyougo:10000174",
+          "n_seen": 29,
+          "low_seen": 1060
+        },
+        {
+          "name": "【1個(1kg)・送料無料※遠方除く】アリサン オートミール 1kg 有機JAS",
+          "price": 1420,
+          "shop": "TUCANO 楽天市場店",
+          "review_avg": 4.87,
+          "review_count": 54,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rix9o.qyx0vc79.g00rix9o.qyx0w487/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftucano%2F10001114-sm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftucano%2Fi%2F10001115%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tucano/cabinet/04061402/imgrc0072087782.jpg?_ex=128x128",
+          "postage": "別",
+          "total": 1.0,
+          "unit_price": 1420.0,
+          "code": "tucano:10001115",
+          "n_seen": 29,
+          "low_seen": 1420
+        },
+        {
+          "name": "オートミール クイックオーツ オーツ麦100% 1kg 無添加 オーツ麦 無添加 送料無料 燕麦 オーツ麦 高品質 オートミール 業務用 食物繊維 鉄分 カルシウム 不溶性 水溶性 ダイエット食品 筋トレ 置き換え食品 ヘルシー 健康 非常食",
+          "price": 1480,
+          "shop": "Eight Shop",
+          "review_avg": 4.55,
+          "review_count": 33,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2p6o.qyx0vb1e.g00u2p6o.qyx0wdd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feightshop-direct%2Foatmeal1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feightshop-direct%2Fi%2F10000068%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/eightshop-direct/cabinet/sobako/oqu-01-00-1kg.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 1.0,
+          "unit_price": 1480.0,
+          "code": "eightshop-direct:10000068",
+          "n_seen": 29,
+          "low_seen": 1480
+        },
+        {
+          "name": "《送料無料》クエーカー インスタントオートミールオリジナル 1kg × 2個 【 まとめ買い 】",
+          "price": 3040,
+          "shop": "にっぽん津々浦々",
+          "review_avg": 4.72,
+          "review_count": 25,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7kko.qyx0vf47.g00r7kko.qyx0we22/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsutsu-uraura%2Fquaker-1000-2s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsutsu-uraura%2Fi%2F10010286%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tsutsu-uraura/cabinet/09412337/9556174100028-502.jpg?_ex=128x128",
+          "postage": "別",
+          "total": 2.0,
+          "unit_price": 1520.0,
+          "code": "tsutsu-uraura:10010286",
+          "n_seen": 29,
+          "low_seen": 3040
+        },
+        {
+          "name": "オーガニック オートミール 無添加 ロールドオーツ 業務用 1kg 有機栽培 離乳食 送料無料 オートグローツ 元気のたね 元気 オート",
+          "price": 1580,
+          "shop": "元気のたねKFV",
+          "review_avg": 4.67,
+          "review_count": 86,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s7peo.qyx0v706.g00s7peo.qyx0wbf9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkfv-fruit%2Fo-otomiru-1k%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkfv-fruit%2Fi%2F10000150%2F&rafcid=wsc_i_is_e80a590a-ebe4-4f65-8820-b0c8d8a3d58f",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kfv-fruit/cabinet/04816043/otomiru-01.jpg?_ex=128x128",
+          "postage": "込み",
+          "total": 1.0,
+          "unit_price": 1580.0,
+          "code": "kfv-fruit:10000150",
+          "n_seen": 29,
+          "low_seen": 1580
+        }
+      ],
+      "fetched": 8,
+      "confirmed": 6,
+      "excluded_outlier": 0,
+      "updated": "2026-12-12 20:44 JST",
       "status": "pending"
     }
   }
