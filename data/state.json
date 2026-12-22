@@ -6,7 +6,7 @@
     },
     "researcher": {
       "done": 914,
-      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDxoXd21esQWkLPQENaH, path: /v1/messages, type: authentication_error)）"
+      "status": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2GH71GhEjGNFiR755L, path: /v1/messages, type: authentication_error)）"
     },
     "writer": {
       "done": 10,
@@ -21,151 +21,11 @@
       "status": "ランキング rank-battery-aa を更新（状態: pending）"
     },
     "analyst": {
-      "done": 62,
+      "done": 63,
       "status": "収益を集計済み"
     }
   },
   "log": [
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABXhBnRqyD4YWhFrvsv, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABY3h4mHeKWMvRfMpGb, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「紅茶 ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABYQ1SszXqxBKbo1DsW, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABYm3F7Gtm9vmM27wnp, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABZ7UogrAAyefjN5o7S, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABZTd1wYxXv4UP4TGVY, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABZpJDfk81JmVqX15vy, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABaAY8UXjmkDdHU2699, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABaX4fR84twZTEfRCdT, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:02",
-      "agent": "researcher",
-      "msg": "「オートミール 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABas4gdpPDTvkGJh52u, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ミックスナッツ 無塩 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABbDSHcimyPbLwDw3ze, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ツナ缶 24缶」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABbb7XCLi42QNGUczhW, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABbwQQpDe5bYvoq1YhW, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「薄力粉 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABcHUub1cqUdNYQ7DgJ, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Mサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABcg4ham8GT48a9oypB, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ベビー おむつ パンツ Lサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABd2byoDx2XjxtVsh4C, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABdNZXNNJY177tT529w, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABdiZYV9DXcZWBF1QMS, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABe4KhEofEpRaB4DEz2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「単3 乾電池 アルカリ 20本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABeQMhsFZbSTd8KaeJs, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「不織布マスク 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABeopLyVcPhyuT6Q6U2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABfAp9LebJCq4WHCeYT, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "researcher",
-      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiABfWzLBZc38wqPU3Hw5, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/19 10:03",
-      "agent": "analyst",
-      "msg": "累計報酬0円・成果0件（実績データなし）"
-    },
-    {
-      "t": "12/20 09:30",
-      "agent": "researcher",
-      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiC2uFNLmQAPA1Fr92Xx2, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/20 09:30",
-      "agent": "researcher",
-      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiC2ubtcxbrHx8ohDwHXt, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/20 09:30",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiC2uwwNk4DaqthCC4RQN, path: /v1/messages, type: authentication_error)）"
-    },
-    {
-      "t": "12/20 09:30",
-      "agent": "researcher",
-      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiC2vKxSdWXo5ZzV1Lz7Z, path: /v1/messages, type: authentication_error)）"
-    },
     {
       "t": "12/20 09:30",
       "agent": "researcher",
@@ -423,6 +283,146 @@
     },
     {
       "t": "12/21 09:57",
+      "agent": "analyst",
+      "msg": "累計報酬0円・成果0件（実績データなし）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「炭酸水 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG27GubQdxdZzZyBg1wV, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「炭酸水 1L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG27caGcAPCPg5Q1PsUK, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 2L 12本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG27xGCJBBQXuQbmGZoV, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「ミネラルウォーター 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG28J16tGtbPjKwpKP1d, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「お茶 ペットボトル 500ml 24本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG28de44wHUwSEuGAQxV, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「麦茶 ティーバッグ 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG28yDX9x5ZKTadWujCs, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「紅茶 ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG29K8M7hes5CvbJsyAD, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「ルイボスティー ティーバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG29exhWWpeuBeush9ar, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「コーヒー ドリップバッグ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG29zcdr5HUQsNoZRDN8, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:02",
+      "agent": "researcher",
+      "msg": "「コーヒー豆 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2ALVic5Uc2924XRoh8, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「米 10kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2AieEn6zhDhtiMkSTJ, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「米 30kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2B4NtXdLkyQWLxFbRm, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「パスタ 乾麺 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2BQ4pKFhTVHCEoBc5D, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「オートミール 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2BjaKdc6EEKgDrqY7a, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「ミックスナッツ 無塩 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2C5h3N9YDNzqgCZURr, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「ツナ缶 24缶」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2CSk4yDoCziDSg2dgR, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「鶏むね肉 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2CnTVHAQJCBkCa7Cs5, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「薄力粉 1kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2D7xkNcr2fRqdXR1qH, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Mサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2DUiQhgHxuQcd7C7wx, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「ベビー おむつ パンツ Lサイズ」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2DpnAD8Dh9SoAHKxQb, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「洗濯洗剤 詰め替え 大容量」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2EB8GWXXJWka3qoCS7, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「食器用洗剤 詰め替え」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2EWjzPHJYi7yHMSx14, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:03",
+      "agent": "researcher",
+      "msg": "「ゴミ袋 45L 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2Erf3YuXurxt32ug4q, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:04",
+      "agent": "researcher",
+      "msg": "「単3 乾電池 アルカリ 20本」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2FEPFkimjD645HXun7, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:04",
+      "agent": "researcher",
+      "msg": "「不織布マスク 100枚」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2Faqp1hbYbZj8Cc392, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:04",
+      "agent": "researcher",
+      "msg": "「ドッグフード 成犬 5kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2Fvv4Qvys2rVs8ukdt, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:04",
+      "agent": "researcher",
+      "msg": "「キャットフード 成猫 2kg」のランキング更新に失敗（AuthenticationError: 401 invalid x-api-key (request_id: req_011CiG2GH71GhEjGNFiR755L, path: /v1/messages, type: authentication_error)）"
+    },
+    {
+      "t": "12/22 12:04",
       "agent": "analyst",
       "msg": "累計報酬0円・成果0件（実績データなし）"
     }
